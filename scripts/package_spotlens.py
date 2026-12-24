@@ -47,6 +47,10 @@ def main():
     tree('presets')
     tree('assets/models')
     tree('data/models/mobilenet-ssd')
+    if not (ROOT / 'data/adminbeta/manifest.json').is_file():
+        raise SystemExit('Prepare adminbeta review media before packaging: scripts/prepare_admin_media.py --ffmpeg PATH')
+    tree('data/adminbeta')
+    copy_file('scripts/prepare_admin_media.py', 'tools/prepare_admin_media.py')
     tree('apps/parking_web', excludes=('build', '.dart_tool', '.idea', 'parking_web.iml', 'run-web.ps1'))
     tree('apps/parking_web/build/web', 'public')
     tree('third_party')

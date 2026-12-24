@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/chuanqi305/MobileNet-SSD",
+  "revision": "bb17b6c3eef36d80be441ae8e5339be66e8e3b7a",
+  "files": [
+    {
+      "name": "deploy.prototxt",
+      "url": "https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/bb17b6c3eef36d80be441ae8e5339be66e8e3b7a/deploy.prototxt",
+      "size": 44667,
+      "sha256": "2d180f723b3109e21f8287f6b3c691390d07b60eed998327cd3259ffa0e50608"
+    },
+    {
+      "name": "mobilenet_iter_73000.caffemodel",
+      "url": "https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/bb17b6c3eef36d80be441ae8e5339be66e8e3b7a/mobilenet_iter_73000.caffemodel",
+      "size": 23306119,
+      "sha256": "52eed8be80522c152a17fb56740de705b79881bde1a167e0e747310523685fc7"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/bb17b6c3eef36d80be441ae8e5339be66e8e3b7a/LICENSE",
+      "size": 1067,
+      "sha256": "5de433821cfe672af2fca73c3005f48af16121c95f6a11e1031b07807ea59905"
+    }
+  ]
+}

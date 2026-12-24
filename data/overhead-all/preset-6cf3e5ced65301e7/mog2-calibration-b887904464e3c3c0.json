@@ -1,0 +1,1191 @@
+{
+  "model_signature": "356b90b227158ee02a44fc4f5d266c64d620a2d19d5d8530a0801df4ee5bec1a",
+  "parameters": {
+    "version": 1,
+    "history": 500,
+    "var_threshold": 16.0,
+    "detect_shadows": true,
+    "learning_rate": 0.001,
+    "bootstrap_applications": 30,
+    "morphology_kernel": 3,
+    "gap_reset_seconds": 15,
+    "restabilization_samples": 2,
+    "colour": "BGR-gaussian-5x5",
+    "seed": "verified-empty-bay-mosaic"
+  },
+  "sample_interval_seconds": 3.0,
+  "source_sessions": [
+    "overhead-1"
+  ],
+  "slots": {
+    "WL01": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL06": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "WL08": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL09": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL11": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WL12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR01": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR06": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "W02": {
+      "status": "calibrated",
+      "reason": null,
+      "vacant_max": 0.07963286713286713,
+      "occupied_min": 0.7098339160839161,
+      "vacant_count": 5,
+      "occupied_count": 5
+    },
+    "WR09": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "WR10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "W01": {
+      "status": "calibrated",
+      "reason": null,
+      "vacant_max": 0.01791958041958042,
+      "occupied_min": 0.5881118881118881,
+      "vacant_count": 5,
+      "occupied_count": 5
+    },
+    "WR12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML01": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "ML04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML06": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML08": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ML11": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "ML12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR01": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "MR06": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR08": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "MR10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "MR11": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "MR12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL01": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "E01": {
+      "status": "calibrated",
+      "reason": null,
+      "vacant_max": 0.049300699300699295,
+      "occupied_min": 0.7035839160839161,
+      "vacant_count": 5,
+      "occupied_count": 5
+    },
+    "EL07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "EL08": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL09": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "EL10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "EL11": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "EL12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER02": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "ER03": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER04": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER05": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER06": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER07": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER08": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER09": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "ER10": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 5,
+      "occupied_count": 0
+    },
+    "ER11": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    },
+    "ER12": {
+      "status": "uncalibrated",
+      "reason": "need_five_samples_per_state",
+      "vacant_count": 0,
+      "occupied_count": 0
+    }
+  },
+  "samples": [
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 3,
+      "position_seconds": 0.125,
+      "slot_id": "W02",
+      "label": "occupied",
+      "foreground_ratio": 0.7108828671328671
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 3,
+      "position_seconds": 0.125,
+      "slot_id": "W01",
+      "label": "occupied",
+      "foreground_ratio": 0.6245629370629371
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 9,
+      "position_seconds": 0.375,
+      "slot_id": "W02",
+      "label": "occupied",
+      "foreground_ratio": 0.7095716783216783
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 9,
+      "position_seconds": 0.375,
+      "slot_id": "W01",
+      "label": "occupied",
+      "foreground_ratio": 0.6116695804195804
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 15,
+      "position_seconds": 0.625,
+      "slot_id": "W02",
+      "label": "occupied",
+      "foreground_ratio": 0.7172202797202797
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 15,
+      "position_seconds": 0.625,
+      "slot_id": "W01",
+      "label": "occupied",
+      "foreground_ratio": 0.6005244755244755
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 21,
+      "position_seconds": 0.875,
+      "slot_id": "W02",
+      "label": "occupied",
+      "foreground_ratio": 0.71875
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 21,
+      "position_seconds": 0.875,
+      "slot_id": "W01",
+      "label": "occupied",
+      "foreground_ratio": 0.5979020979020979
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 24,
+      "position_seconds": 1.0,
+      "slot_id": "E01",
+      "label": "occupied",
+      "foreground_ratio": 0.7202797202797203
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 27,
+      "position_seconds": 1.125,
+      "slot_id": "W02",
+      "label": "occupied",
+      "foreground_ratio": 0.7185314685314685
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 27,
+      "position_seconds": 1.125,
+      "slot_id": "W01",
+      "label": "occupied",
+      "foreground_ratio": 0.5856643356643356
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 48,
+      "position_seconds": 2.0,
+      "slot_id": "E01",
+      "label": "occupied",
+      "foreground_ratio": 0.7130681818181818
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 72,
+      "position_seconds": 3.0,
+      "slot_id": "E01",
+      "label": "occupied",
+      "foreground_ratio": 0.7318618881118881
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 96,
+      "position_seconds": 4.0,
+      "slot_id": "E01",
+      "label": "occupied",
+      "foreground_ratio": 0.7067307692307693
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "WL07",
+      "label": "vacant",
+      "foreground_ratio": 0.02556818181818182
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "ML03",
+      "label": "vacant",
+      "foreground_ratio": 0.042176573426573424
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "ML11",
+      "label": "vacant",
+      "foreground_ratio": 0.04326923076923077
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "MR05",
+      "label": "vacant",
+      "foreground_ratio": 0.0030594405594405595
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "MR08",
+      "label": "vacant",
+      "foreground_ratio": 0.007211538461538462
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "MR10",
+      "label": "vacant",
+      "foreground_ratio": 0.017045454545454544
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "E01",
+      "label": "occupied",
+      "foreground_ratio": 0.7027972027972028
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "EL07",
+      "label": "vacant",
+      "foreground_ratio": 0.03496503496503497
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "EL11",
+      "label": "vacant",
+      "foreground_ratio": 0.06774475524475525
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "ER02",
+      "label": "vacant",
+      "foreground_ratio": 0.06621503496503496
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "ER09",
+      "label": "vacant",
+      "foreground_ratio": 0.05354020979020979
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 120,
+      "position_seconds": 5.0,
+      "slot_id": "ER10",
+      "label": "vacant",
+      "foreground_ratio": 0.12412587412587413
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 228,
+      "position_seconds": 9.5,
+      "slot_id": "W01",
+      "label": "vacant",
+      "foreground_ratio": 0.018138111888111888
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 228,
+      "position_seconds": 9.5,
+      "slot_id": "E01",
+      "label": "vacant",
+      "foreground_ratio": 0.037587412587412584
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "WL07",
+      "label": "vacant",
+      "foreground_ratio": 0.04108391608391608
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "W01",
+      "label": "vacant",
+      "foreground_ratio": 0.014423076923076924
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "ML03",
+      "label": "vacant",
+      "foreground_ratio": 0.08085664335664336
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "ML11",
+      "label": "vacant",
+      "foreground_ratio": 0.05354020979020979
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "MR05",
+      "label": "vacant",
+      "foreground_ratio": 0.015078671328671328
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "MR08",
+      "label": "vacant",
+      "foreground_ratio": 0.019667832167832168
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "MR10",
+      "label": "vacant",
+      "foreground_ratio": 0.04479895104895105
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "E01",
+      "label": "vacant",
+      "foreground_ratio": 0.030812937062937064
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "EL07",
+      "label": "vacant",
+      "foreground_ratio": 0.043924825174825176
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "EL11",
+      "label": "vacant",
+      "foreground_ratio": 0.10074300699300699
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "ER02",
+      "label": "vacant",
+      "foreground_ratio": 0.08304195804195805
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "ER09",
+      "label": "vacant",
+      "foreground_ratio": 0.07277097902097902
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 240,
+      "position_seconds": 10.0,
+      "slot_id": "ER10",
+      "label": "vacant",
+      "foreground_ratio": 0.1361451048951049
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 252,
+      "position_seconds": 10.5,
+      "slot_id": "W01",
+      "label": "vacant",
+      "foreground_ratio": 0.017045454545454544
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 252,
+      "position_seconds": 10.5,
+      "slot_id": "E01",
+      "label": "vacant",
+      "foreground_ratio": 0.05026223776223776
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 264,
+      "position_seconds": 11.0,
+      "slot_id": "W01",
+      "label": "vacant",
+      "foreground_ratio": 0.01333041958041958
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 264,
+      "position_seconds": 11.0,
+      "slot_id": "E01",
+      "label": "vacant",
+      "foreground_ratio": 0.03496503496503497
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 276,
+      "position_seconds": 11.5,
+      "slot_id": "W01",
+      "label": "vacant",
+      "foreground_ratio": 0.016171328671328672
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 276,
+      "position_seconds": 11.5,
+      "slot_id": "E01",
+      "label": "vacant",
+      "foreground_ratio": 0.045454545454545456
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "WL07",
+      "label": "vacant",
+      "foreground_ratio": 0.054414335664335664
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "ML03",
+      "label": "vacant",
+      "foreground_ratio": 0.08479020979020979
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "ML11",
+      "label": "vacant",
+      "foreground_ratio": 0.08041958041958042
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "MR05",
+      "label": "vacant",
+      "foreground_ratio": 0.02054195804195804
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "MR08",
+      "label": "vacant",
+      "foreground_ratio": 0.01048951048951049
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "MR10",
+      "label": "vacant",
+      "foreground_ratio": 0.031687062937062936
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "EL07",
+      "label": "vacant",
+      "foreground_ratio": 0.05638111888111888
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "EL11",
+      "label": "vacant",
+      "foreground_ratio": 0.12281468531468531
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "ER02",
+      "label": "vacant",
+      "foreground_ratio": 0.17263986013986013
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "ER09",
+      "label": "vacant",
+      "foreground_ratio": 0.11538461538461539
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 360,
+      "position_seconds": 15.0,
+      "slot_id": "ER10",
+      "label": "vacant",
+      "foreground_ratio": 0.14816433566433568
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "WL07",
+      "label": "vacant",
+      "foreground_ratio": 0.026223776223776224
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "ML03",
+      "label": "vacant",
+      "foreground_ratio": 0.1138548951048951
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "ML11",
+      "label": "vacant",
+      "foreground_ratio": 0.07714160839160839
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "MR05",
+      "label": "vacant",
+      "foreground_ratio": 0.01638986013986014
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "MR08",
+      "label": "vacant",
+      "foreground_ratio": 0.019886363636363636
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "MR10",
+      "label": "vacant",
+      "foreground_ratio": 0.03299825174825175
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "EL07",
+      "label": "vacant",
+      "foreground_ratio": 0.06359265734265734
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "EL11",
+      "label": "vacant",
+      "foreground_ratio": 0.06840034965034965
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "ER02",
+      "label": "vacant",
+      "foreground_ratio": 0.15034965034965034
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "ER09",
+      "label": "vacant",
+      "foreground_ratio": 0.08129370629370629
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 480,
+      "position_seconds": 20.0,
+      "slot_id": "ER10",
+      "label": "vacant",
+      "foreground_ratio": 0.14357517482517482
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 576,
+      "position_seconds": 24.0,
+      "slot_id": "W02",
+      "label": "vacant",
+      "foreground_ratio": 0.0832604895104895
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 576,
+      "position_seconds": 24.0,
+      "slot_id": "EL09",
+      "label": "vacant",
+      "foreground_ratio": 0.025349650349650348
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 588,
+      "position_seconds": 24.5,
+      "slot_id": "W02",
+      "label": "vacant",
+      "foreground_ratio": 0.057692307692307696
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 588,
+      "position_seconds": 24.5,
+      "slot_id": "EL09",
+      "label": "vacant",
+      "foreground_ratio": 0.020323426573426572
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 612,
+      "position_seconds": 25.5,
+      "slot_id": "W02",
+      "label": "vacant",
+      "foreground_ratio": 0.04895104895104895
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 612,
+      "position_seconds": 25.5,
+      "slot_id": "EL09",
+      "label": "vacant",
+      "foreground_ratio": 0.0194493006993007
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "WL07",
+      "label": "vacant",
+      "foreground_ratio": 0.029064685314685316
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "W02",
+      "label": "vacant",
+      "foreground_ratio": 0.051573426573426576
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "ML03",
+      "label": "vacant",
+      "foreground_ratio": 0.07888986013986014
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "ML11",
+      "label": "vacant",
+      "foreground_ratio": 0.07910839160839161
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "MR05",
+      "label": "vacant",
+      "foreground_ratio": 0.012674825174825174
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "MR08",
+      "label": "vacant",
+      "foreground_ratio": 0.005026223776223776
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "MR10",
+      "label": "vacant",
+      "foreground_ratio": 0.048513986013986016
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "EL07",
+      "label": "vacant",
+      "foreground_ratio": 0.04960664335664336
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "EL09",
+      "label": "vacant",
+      "foreground_ratio": 0.019886363636363636
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "EL11",
+      "label": "vacant",
+      "foreground_ratio": 0.08828671328671328
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "ER02",
+      "label": "vacant",
+      "foreground_ratio": 0.12041083916083917
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "ER09",
+      "label": "vacant",
+      "foreground_ratio": 0.05179195804195804
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 624,
+      "position_seconds": 26.0,
+      "slot_id": "ER10",
+      "label": "vacant",
+      "foreground_ratio": 0.06905594405594405
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 636,
+      "position_seconds": 26.5,
+      "slot_id": "W02",
+      "label": "vacant",
+      "foreground_ratio": 0.06512237762237762
+    },
+    {
+      "clip_id": "overhead-1",
+      "frame_index": 636,
+      "position_seconds": 26.5,
+      "slot_id": "EL09",
+      "label": "vacant",
+      "foreground_ratio": 0.015078671328671328
+    }
+  ],
+  "sample_pixel_hashes": {
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000120.png": "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000240.png": "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000360.png": "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000480.png": "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000624.png": "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000576.png": "8731805a25e2571220f91edae2da1aec8bfff4bee1871101dddd8c608102cbde",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000588.png": "aef84a9e707fd0b682b749d31d817a5d8b6c4d0ac21afca40504adaefb774848",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000612.png": "cb88d52706040ef0979879131b697ae470c0151fa3249e623771328c8bd1ef15",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000636.png": "8bceb79fb1168dec7bd517fdaee25b553e246f42ae86af7f6d6d1c6c55f35378",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000003.png": "517565c634b280bdb0a3f0e4422aa44f0c51335b9624dd575efaf903f095433d",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000009.png": "523eba193fb28afd9c876ead2fd5442e474fef69d9e63be7e8f5a654ec2d4c10",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000015.png": "d0a2e9a3614a470e78ed88511a0313690e893b4b483da581bcd50dbf4b4d89f1",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000021.png": "66f20a03438c4d0bd8817a25c4731f9f4c5ee71484ff997400156f9d777eaca1",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000027.png": "d00ac242f4e03fb975bfca0eef91f56f1be4d715c48dfc47cb37d93f0eee4039",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000228.png": "41ea51324a407cd7a303cabf034c45a2c1486d0119dba757b43f9b6d001d8dee",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000252.png": "0de9b600ae769002ef3d14a2dd583007bd698829f80251ca1e8e60217956ba20",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000264.png": "f68043a72d9944e960970f2d929075f725b4cb071105a546cad69d282a9b4e85",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000276.png": "e9c5553d5b4073400fbbb16be7793a42b17f7379df43bfa43bb0bc209845923e",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000024.png": "cc23031f3e03ef4a8fdded10b7ca23ac5c775a78398878a3e8dfc1945365d663",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000048.png": "5d99385a7b4b17b03daa742f9d16f885338895a0a725ff16be2917d83badd6b2",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000072.png": "16018ff5aa60c6e9b57bf9ae03251796b4d405662fa987219ad7daf898bceeaf",
+    "C:\\Users\\Ji Yeung\\Downloads\\Capstone Project Implementation\\data\\overhead-all\\preset-6cf3e5ced65301e7\\frames\\overhead-1-000096.png": "9e695b7a9f7bd306573d5d2d97ebb854debeea0b9b384f49d93dd37f64e4d0cb"
+  },
+  "created_at": "2026-09-20T17:19:00.552158+00:00",
+  "evaluation_status": "demonstration_calibration_not_independent_accuracy",
+  "model_update_schedule": "same source frames as runtime; extra labels use learningRate=0"
+}

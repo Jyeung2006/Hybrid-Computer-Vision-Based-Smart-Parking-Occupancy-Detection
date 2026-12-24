@@ -1,0 +1,18 @@
+[Unit]
+Description=Spotlens parking website and recorded replay API
+After=network.target
+
+[Service]
+Type=simple
+# Edit User, Group and BOTH paths to match the actual uploaded folder/account.
+User=spotlens
+Group=spotlens
+WorkingDirectory=/opt/spotlens
+EnvironmentFile=/etc/spotlens.env
+ExecStart=/opt/spotlens/.venv/bin/python serve.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -68,8 +68,8 @@ class _ParkingHomePageState extends State<ParkingHomePage>
       ),
       content: Text(
         widget.snapshot.isDemo
-            ? 'These are sample counts for the home page design. They are not connected to a camera or live parking feed.\n\nCHAD has 9 demo spaces and Overhead has 69. Availability is calculated from the same counts shown in the chart.'
-            : 'Counts come from the Python system’s Final decisions for the selected CHAD recording and the Overhead recording. These recordings cover different periods, so the combined total is not live availability.\n\nProvisional occupied results count as occupied and are labelled separately. Uncertain and unknown bays never count as available. Each card shows the recording position and analysis time.',
+            ? 'These are sample counts for the home page design. They are not connected to a camera or live parking feed.\n\nParking Area A has 9 demo spaces and Parking Area B has 69. Availability is calculated from the same counts shown in the chart.'
+            : 'Counts come from the Python system’s Final decisions for the selected Parking Area A recording and the Parking Area B recording. These recordings cover different periods, so the combined total is not live availability.\n\nProvisional occupied results count as occupied and are labelled separately. Uncertain and unknown bays never count as available. Each card shows the recording position and analysis time.',
       ),
       actions: [
         TextButton(

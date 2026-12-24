@@ -72,9 +72,11 @@ def test_optional_basic_authentication(package):
     server, thread = serve(package, username='demo', password='test-pass')
     try:
         assert request(server)[0] == 401
+        assert request(server, method='HEAD')[0] == 401
         assert request(server, auth='Basic wrong')[0] == 401
         token = base64.b64encode(b'demo:test-pass').decode()
         assert request(server, auth='Basic ' + token)[0] == 200
+        assert request(server, method='HEAD', auth='Basic ' + token)[0] == 200
     finally:
         close(server, thread)
 

@@ -20,6 +20,10 @@ void main() {
     expect(demoSnapshot.areas.first.available, 2);
     expect(demoSnapshot.areas.last.available, 24);
     expect(demoSnapshot.occupancy, closeTo(2 / 3, .0001));
+    expect(demoSnapshot.areas.first.displayName, 'Parking Area A');
+    expect(demoSnapshot.areas.last.displayName, 'Parking Area B');
+    expect(demoSnapshot.areas.first.id, 'chad');
+    expect(demoSnapshot.areas.last.id, 'overhead');
   });
 
   test('empty, fully occupied and zero capacity have finite fractions', () {

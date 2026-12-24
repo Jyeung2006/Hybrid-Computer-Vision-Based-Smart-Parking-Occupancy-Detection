@@ -41,6 +41,12 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    // Preserve bookmarks from the original hash-routed Flutter release.
+    if (location.pathname === '/' && ['#/replay', '#/adminbeta'].includes(location.hash)) {
+      history.replaceState(null, '', location.hash.slice(1) + location.search);
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

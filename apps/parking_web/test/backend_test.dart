@@ -199,7 +199,10 @@ void main() {
       expect(find.text('2/9 occupied'), findsOneWidget);
       expect(find.text('54/69 occupied'), findsOneWidget);
       expect(find.textContaining('6 occupied (P)'), findsNWidgets(2));
-      expect(find.textContaining('chad-1 · sample 27s'), findsOneWidget);
+      expect(
+        find.textContaining('Parking Area A · Recording 1 · sample 27s'),
+        findsOneWidget,
+      );
       await tester.pumpWidget(const SizedBox());
     });
   }

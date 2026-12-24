@@ -77,14 +77,24 @@ void main() {
   });
 
   for (final width in [320.0, 390.0, 768.0, 1440.0]) {
-    testWidgets('replay controls and bays fit ${width.toInt()}px', (tester) async {
+    testWidgets('replay controls and bays fit ${width.toInt()}px', (
+      tester,
+    ) async {
       tester.view.physicalSize = Size(width, 900);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
       addTearDown(tester.view.resetDevicePixelRatio);
-      final client = MockClient((_) async => http.Response(jsonEncode(fixture()), 200));
-      await tester.pumpWidget(MaterialApp(home: ReplayPage(client: client,
-        base: Uri.parse('http://localhost:8765'))));
+      final client = MockClient(
+        (_) async => http.Response(jsonEncode(fixture()), 200),
+      );
+      await tester.pumpWidget(
+        MaterialApp(
+          home: ReplayPage(
+            client: client,
+            base: Uri.parse('http://localhost:8765'),
+          ),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
     });

@@ -10,6 +10,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import argparse
 import json
 from pathlib import Path
+import re
 import threading
 import traceback
 from urllib.parse import parse_qs, urlsplit, unquote
@@ -17,6 +18,7 @@ from urllib.parse import parse_qs, urlsplit, unquote
 from .catalog import PROJECT_ROOT, CLIPS
 from .opencv_first import DECISION_POLICY
 from .replay_service import ReplayJob, SOURCES
+from .admin_review import AdminReviewStore, IDS as ADMIN_RECORDINGS
 
 STATES = ('occupied', 'vacant', 'uncertain', 'unknown')
 CHAD_RECORDINGS = tuple(c.id for c in CLIPS)
@@ -226,6 +228,11 @@ class AnalysisJob:
 class ParkingHandler(SimpleHTTPRequestHandler):
     def __init__(self, *args, store, job, replay, web_root, **kwargs):
         self.store, self.job, self.replay = store, job, replay
+        # Shared cache, but no model preparation or inference on these GETs.
+        with store.lock:
+            if not hasattr(store, '_admin_review'):
+                store._admin_review = AdminReviewStore(store.root)
+        self.admin = store._admin_review
         self.web_root = Path(web_root).resolve()
         super().__init__(*args, directory=str(self.web_root), **kwargs)
 
@@ -243,12 +250,83 @@ class ParkingHandler(SimpleHTTPRequestHandler):
         self.send_header('X-Content-Type-Options', 'nosniff')
         self.send_header('Content-Length', str(len(body)))
         self.end_headers()
-        self.wfile.write(body)
+        if self.command != 'HEAD':
+            self.wfile.write(body)
+
+    def review_video(self, recording):
+        path, info = self.admin.media(recording)
+        if path is None:
+            return self.send_json({'error': 'Review video is missing or outdated. Prepare adminbeta media.'}, 503)
+        size = info['bytes']
+        etag = '"' + info['sha256'] + '"'
+        start, end, code = 0, size - 1, 200
+        requested = self.headers.get('Range')
+        if requested and self.headers.get('If-Range', etag) == etag:
+            match = re.fullmatch(r'bytes=(\d*)-(\d*)', requested.strip())
+            try:
+                if not match or not any(match.groups()):
+                    raise ValueError()
+                left, right = match.groups()
+                if left:
+                    start = int(left); end = min(int(right), size - 1) if right else size - 1
+                else:
+                    suffix = int(right)
+                    if suffix <= 0:
+                        raise ValueError()
+                    start = max(0, size - suffix)
+                if start >= size or start > end:
+                    raise ValueError()
+                code = 206
+            except ValueError:
+                self.send_response(416)
+                self.send_header('Content-Range', f'bytes */{size}')
+                self.send_header('Content-Length', '0')
+                self.end_headers()
+                return
+        self.send_response(code)
+        self.send_header('Content-Type', 'video/mp4')
+        self.send_header('Accept-Ranges', 'bytes')
+        self.send_header('ETag', etag)
+        self.send_header('Cache-Control', 'private, max-age=0, must-revalidate')
+        self.send_header('X-Content-Type-Options', 'nosniff')
+        self.send_header('Content-Length', str(end - start + 1))
+        if code == 206:
+            self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
+        self.end_headers()
+        if self.command == 'HEAD':
+            return
+        try:
+            with path.open('rb') as handle:
+                handle.seek(start); remaining = end - start + 1
+                while remaining:
+                    chunk = handle.read(min(65536, remaining))
+                    if not chunk:
+                        break
+                    self.wfile.write(chunk); remaining -= len(chunk)
+        except (BrokenPipeError, ConnectionResetError):
+            pass  # Normal when a browser cancels a seek or switches recording.
+
+    def do_HEAD(self):
+        self.do_GET()
 
     def do_GET(self):
         if not self._local_request():
             return self.send_json({'error': 'Local requests only'}, 403)
         url = urlsplit(self.path)
+        if url.path.startswith('/api/adminbeta/'):
+            try:
+                if url.path == '/api/adminbeta/recordings':
+                    data = self.admin.catalog()
+                    data['analysis'] = self.job.status()
+                    return self.send_json(data)
+                match = re.fullmatch(r'/api/adminbeta/recordings/([^/]+)/(timeline|video)', url.path)
+                if match and match[1] in ADMIN_RECORDINGS:
+                    if match[2] == 'video':
+                        return self.review_video(match[1])
+                    return self.send_json(self.admin.timeline(match[1]))
+                return self.send_json({'error': 'Not found'}, 404)
+            except (OSError, KeyError, ValueError, TypeError):
+                return self.send_json({'error': 'Recorded review is temporarily unavailable'}, 503)
         if url.path == '/api/occupancy':
             try:
                 selected = parse_qs(url.query).get('chad', ['chad-1'])[0]
@@ -263,13 +341,24 @@ class ParkingHandler(SimpleHTTPRequestHandler):
             return self.send_json(self.replay.store.snapshot())
         if url.path.startswith('/api/'):
             return self.send_json({'error': 'Not found'}, 404)
+        if url.path in ('/adminbeta/', '/replay/'):
+            self.send_response(301)
+            self.send_header('Location', url.path.rstrip('/') + ('?' + url.query if url.query else ''))
+            self.send_header('Content-Length', '0')
+            self.end_headers()
+            return
+        if url.path in ('/adminbeta', '/replay'):
+            self.path = '/index.html'
         # Only built web assets can be served, including when a symlink exists.
         path = (self.web_root / unquote(url.path).lstrip('/')).resolve()
         if not path.is_relative_to(self.web_root):
             return self.send_json({'error': 'Not found'}, 404)
         if path.is_dir() and not (path / 'index.html').is_file():
             return self.send_json({'error': 'Not found'}, 404)
-        super().do_GET()
+        if self.command == 'HEAD':
+            super().do_HEAD()
+        else:
+            super().do_GET()
 
     def do_POST(self):
         if (not self._local_request() or self.headers.get('X-Parking-Client') != 'web'

@@ -1,0 +1,2847 @@
+{
+  "version": 1,
+  "source_id": "overhead-demo-camera-1",
+  "source": {
+    "type": "recorded_video"
+  },
+  "setup_image": "frames/overhead-1-000000.png",
+  "interval_seconds": 3,
+  "stale_after_seconds": 15,
+  "alignment": {
+    "min_inliers": 12,
+    "max_displacement_pixels": 8
+  },
+  "slots": [
+    {
+      "id": "WL01",
+      "polygon": [
+        [
+          55,
+          100
+        ],
+        [
+          158,
+          100
+        ],
+        [
+          158,
+          143
+        ],
+        [
+          55,
+          143
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "2bafd650e27a012bd00ff9423e30dc4993f90632b7a9ac033051f58e74b90bc2",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL02",
+      "polygon": [
+        [
+          56,
+          146
+        ],
+        [
+          159,
+          146
+        ],
+        [
+          159,
+          189
+        ],
+        [
+          56,
+          189
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "2a133f2c32d0fb56bafb5fda63c7753761c12d567f689c82e85303eecf6ebee9",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL03",
+      "polygon": [
+        [
+          50,
+          193
+        ],
+        [
+          153,
+          193
+        ],
+        [
+          153,
+          236
+        ],
+        [
+          50,
+          236
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "81cf2de7deb7f5429e5fd924a9a7997e2cbba8e4a2a3e9f209dfa08117a79ea8",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL04",
+      "polygon": [
+        [
+          50,
+          241
+        ],
+        [
+          153,
+          241
+        ],
+        [
+          153,
+          284
+        ],
+        [
+          50,
+          284
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ebb5a0e10dbeebcd0b1c3766896d6a4bd88568301366b5f464f67a6f9e23273d",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL05",
+      "polygon": [
+        [
+          53,
+          289
+        ],
+        [
+          156,
+          289
+        ],
+        [
+          156,
+          332
+        ],
+        [
+          53,
+          332
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "1a4718eb3c60205728167b1c0fd162e0690974ba2e945287a42720a76a321597",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL06",
+      "polygon": [
+        [
+          54,
+          337
+        ],
+        [
+          157,
+          337
+        ],
+        [
+          157,
+          380
+        ],
+        [
+          54,
+          380
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "90e0c5acf5af56151c8de4133d7f17755dc10ea18309b6efe557b1fc504a4064",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL07",
+      "polygon": [
+        [
+          46,
+          384
+        ],
+        [
+          149,
+          384
+        ],
+        [
+          149,
+          427
+        ],
+        [
+          46,
+          427
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "3d4ac20de7c134146de5d6e1631d8d86896cf7996e9dfc90fa5ac49549159ced",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.01849059029206088,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "3d4ac20de7c134146de5d6e1631d8d86896cf7996e9dfc90fa5ac49549159ced"
+      }
+    },
+    {
+      "id": "WL08",
+      "polygon": [
+        [
+          51,
+          431
+        ],
+        [
+          154,
+          431
+        ],
+        [
+          154,
+          474
+        ],
+        [
+          51,
+          474
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "b7c09da5d424de5b4d145a5237423fb223ebeffdeedf46a1c548fa1e90d86b69",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.421742+00:00"
+      }
+    },
+    {
+      "id": "WL09",
+      "polygon": [
+        [
+          52,
+          479
+        ],
+        [
+          155,
+          479
+        ],
+        [
+          155,
+          522
+        ],
+        [
+          52,
+          522
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "17cca8c8cfd62c6ba832d0ff3c9b89296a6b80054f91754be0a03d8f964993e2",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WL10",
+      "polygon": [
+        [
+          52,
+          527
+        ],
+        [
+          155,
+          527
+        ],
+        [
+          155,
+          570
+        ],
+        [
+          52,
+          570
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "86dd20bf205f77284a797e5b093a0f6a00c4374d8c14dbc63f812ad2a23a3e2c",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WL11",
+      "polygon": [
+        [
+          50,
+          573
+        ],
+        [
+          153,
+          573
+        ],
+        [
+          153,
+          616
+        ],
+        [
+          50,
+          616
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "5ae52d9b90b61a1e60dbf9f863ad4feda7b11b03ea0f6f1847300d2d02444f24",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WL12",
+      "polygon": [
+        [
+          56,
+          623
+        ],
+        [
+          159,
+          623
+        ],
+        [
+          159,
+          666
+        ],
+        [
+          56,
+          666
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "faebd58163b80f6f4861afbeed5f0afd191ec3f792ae177353aa5b265bbb9044",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR01",
+      "polygon": [
+        [
+          163,
+          98
+        ],
+        [
+          266,
+          98
+        ],
+        [
+          266,
+          141
+        ],
+        [
+          163,
+          141
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "183d587da551773028b592c349230e22e2b11e52691312df647c3ff4781bb1e5",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR02",
+      "polygon": [
+        [
+          164,
+          146
+        ],
+        [
+          267,
+          146
+        ],
+        [
+          267,
+          189
+        ],
+        [
+          164,
+          189
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "0dc7272145bd561e5a26ea40bb771436b907b132c1f4341ef2a8be27f525d5ab",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR03",
+      "polygon": [
+        [
+          158,
+          194
+        ],
+        [
+          261,
+          194
+        ],
+        [
+          261,
+          237
+        ],
+        [
+          158,
+          237
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "1bf47be70235428dde63f72d0ccba08ae6562351919797144a12e3045f414d1b",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR04",
+      "polygon": [
+        [
+          159,
+          242
+        ],
+        [
+          262,
+          242
+        ],
+        [
+          262,
+          285
+        ],
+        [
+          159,
+          285
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "6f76ee6757e39555dcfd44159d0e66157a314f441de67d31b85f75ecb7838348",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR05",
+      "polygon": [
+        [
+          161,
+          290
+        ],
+        [
+          264,
+          290
+        ],
+        [
+          264,
+          333
+        ],
+        [
+          161,
+          333
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "10835e274778f3521f2dd7e95edf65fa2064c8107508865be3de6f4005897859",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR06",
+      "polygon": [
+        [
+          161,
+          339
+        ],
+        [
+          264,
+          339
+        ],
+        [
+          264,
+          382
+        ],
+        [
+          161,
+          382
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "9633f8359119290ba572f6848dc68a2bb8894a24da623b47d935c8c8413c6501",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR07",
+      "polygon": [
+        [
+          160,
+          387
+        ],
+        [
+          263,
+          387
+        ],
+        [
+          263,
+          430
+        ],
+        [
+          160,
+          430
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "724f443d80efb2227e8cb116a12bc18cde6d727877ea50ec4d595cd6d82b0ef9",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "W02",
+      "polygon": [
+        [
+          162,
+          429
+        ],
+        [
+          265,
+          429
+        ],
+        [
+          265,
+          472
+        ],
+        [
+          162,
+          472
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000648.png",
+      "calibration": {
+        "status": "calibrated",
+        "reason": null,
+        "vacant_max": 0.008649732620320856,
+        "occupied_min": 0.19003856437679967,
+        "vacant_count": 5,
+        "occupied_count": 5,
+        "reference_pixel_hash": "d4da9b7a9c4de8afa052d4ae16cc31932ca2b66419d4432a1ced31d89ec86d42",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "23a88fb79b479244a3d88161e400ae65802ebceae1b08f8e43c16fbba5cbf8d4",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "517565c634b280bdb0a3f0e4422aa44f0c51335b9624dd575efaf903f095433d",
+          "523eba193fb28afd9c876ead2fd5442e474fef69d9e63be7e8f5a654ec2d4c10",
+          "66f20a03438c4d0bd8817a25c4731f9f4c5ee71484ff997400156f9d777eaca1",
+          "8731805a25e2571220f91edae2da1aec8bfff4bee1871101dddd8c608102cbde",
+          "8bceb79fb1168dec7bd517fdaee25b553e246f42ae86af7f6d6d1c6c55f35378",
+          "aef84a9e707fd0b682b749d31d817a5d8b6c4d0ac21afca40504adaefb774848",
+          "cb88d52706040ef0979879131b697ae470c0151fa3249e623771328c8bd1ef15",
+          "d00ac242f4e03fb975bfca0eef91f56f1be4d715c48dfc47cb37d93f0eee4039",
+          "d0a2e9a3614a470e78ed88511a0313690e893b4b483da581bcd50dbf4b4d89f1"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.017974598930481284,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "517565c634b280bdb0a3f0e4422aa44f0c51335b9624dd575efaf903f095433d",
+          "523eba193fb28afd9c876ead2fd5442e474fef69d9e63be7e8f5a654ec2d4c10",
+          "66f20a03438c4d0bd8817a25c4731f9f4c5ee71484ff997400156f9d777eaca1",
+          "8731805a25e2571220f91edae2da1aec8bfff4bee1871101dddd8c608102cbde",
+          "8bceb79fb1168dec7bd517fdaee25b553e246f42ae86af7f6d6d1c6c55f35378",
+          "aef84a9e707fd0b682b749d31d817a5d8b6c4d0ac21afca40504adaefb774848",
+          "cb88d52706040ef0979879131b697ae470c0151fa3249e623771328c8bd1ef15",
+          "d00ac242f4e03fb975bfca0eef91f56f1be4d715c48dfc47cb37d93f0eee4039",
+          "d0a2e9a3614a470e78ed88511a0313690e893b4b483da581bcd50dbf4b4d89f1"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "d4da9b7a9c4de8afa052d4ae16cc31932ca2b66419d4432a1ced31d89ec86d42",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "23a88fb79b479244a3d88161e400ae65802ebceae1b08f8e43c16fbba5cbf8d4"
+      }
+    },
+    {
+      "id": "WR09",
+      "polygon": [
+        [
+          162,
+          478
+        ],
+        [
+          265,
+          478
+        ],
+        [
+          265,
+          521
+        ],
+        [
+          162,
+          521
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d9651479f42cf32b0fa9fcc23f73d17029178047ef3d63c9c9c450eefc7477d4",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "WR10",
+      "polygon": [
+        [
+          167,
+          525
+        ],
+        [
+          270,
+          525
+        ],
+        [
+          270,
+          568
+        ],
+        [
+          167,
+          568
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "fb32acccba209e1409132b8d995caa35a2517dc623bea8bf664e7523ea1bbac9",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "W01",
+      "polygon": [
+        [
+          164,
+          576
+        ],
+        [
+          267,
+          576
+        ],
+        [
+          267,
+          619
+        ],
+        [
+          164,
+          619
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000288.png",
+      "vehicle_empty_reference_images": [
+        "frames/overhead-1-000648.png"
+      ],
+      "calibration": {
+        "status": "calibrated",
+        "reason": null,
+        "vacant_max": 0.009007781434252023,
+        "occupied_min": 0.19685588920883038,
+        "vacant_count": 5,
+        "occupied_count": 5,
+        "reference_pixel_hash": "706c67a724c3a5d33e267b036339d6110f6d5bcd2c375300a65d5fbad828e489",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ab7272b4b8f82c5c0628a2c17a7cd16c996e122300f25f70695a12b068064b54",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "0de9b600ae769002ef3d14a2dd583007bd698829f80251ca1e8e60217956ba20",
+          "41ea51324a407cd7a303cabf034c45a2c1486d0119dba757b43f9b6d001d8dee",
+          "517565c634b280bdb0a3f0e4422aa44f0c51335b9624dd575efaf903f095433d",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "523eba193fb28afd9c876ead2fd5442e474fef69d9e63be7e8f5a654ec2d4c10",
+          "66f20a03438c4d0bd8817a25c4731f9f4c5ee71484ff997400156f9d777eaca1",
+          "d00ac242f4e03fb975bfca0eef91f56f1be4d715c48dfc47cb37d93f0eee4039",
+          "d0a2e9a3614a470e78ed88511a0313690e893b4b483da581bcd50dbf4b4d89f1",
+          "e9c5553d5b4073400fbbb16be7793a42b17f7379df43bfa43bb0bc209845923e",
+          "f68043a72d9944e960970f2d929075f725b4cb071105a546cad69d282a9b4e85"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.018511672151378035,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "0de9b600ae769002ef3d14a2dd583007bd698829f80251ca1e8e60217956ba20",
+          "41ea51324a407cd7a303cabf034c45a2c1486d0119dba757b43f9b6d001d8dee",
+          "517565c634b280bdb0a3f0e4422aa44f0c51335b9624dd575efaf903f095433d",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "523eba193fb28afd9c876ead2fd5442e474fef69d9e63be7e8f5a654ec2d4c10",
+          "66f20a03438c4d0bd8817a25c4731f9f4c5ee71484ff997400156f9d777eaca1",
+          "d00ac242f4e03fb975bfca0eef91f56f1be4d715c48dfc47cb37d93f0eee4039",
+          "d0a2e9a3614a470e78ed88511a0313690e893b4b483da581bcd50dbf4b4d89f1",
+          "e9c5553d5b4073400fbbb16be7793a42b17f7379df43bfa43bb0bc209845923e",
+          "f68043a72d9944e960970f2d929075f725b4cb071105a546cad69d282a9b4e85"
+        ],
+        "additional_reference_hashes": [
+          "d4da9b7a9c4de8afa052d4ae16cc31932ca2b66419d4432a1ced31d89ec86d42"
+        ],
+        "reference_pixel_hash": "706c67a724c3a5d33e267b036339d6110f6d5bcd2c375300a65d5fbad828e489",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ab7272b4b8f82c5c0628a2c17a7cd16c996e122300f25f70695a12b068064b54"
+      }
+    },
+    {
+      "id": "WR12",
+      "polygon": [
+        [
+          165,
+          619
+        ],
+        [
+          268,
+          619
+        ],
+        [
+          268,
+          662
+        ],
+        [
+          165,
+          662
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "2bb76e5df3d0dd87ce4608eb40703c40d426dba2a469cc518320a3731a9c6b82",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "ML01",
+      "polygon": [
+        [
+          406,
+          89
+        ],
+        [
+          509,
+          89
+        ],
+        [
+          509,
+          132
+        ],
+        [
+          406,
+          132
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "c0c7485034c695ff54b50818d07cccb76fbf30be3fb179a9d4feef7ffd3514d9",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "ML02",
+      "polygon": [
+        [
+          402,
+          138
+        ],
+        [
+          505,
+          138
+        ],
+        [
+          505,
+          181
+        ],
+        [
+          402,
+          181
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d7b059921be56c26662fa2cd8f2514043192080a88d2ff60728b2db220b37c04",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      }
+    },
+    {
+      "id": "ML03",
+      "polygon": [
+        [
+          404,
+          189
+        ],
+        [
+          507,
+          189
+        ],
+        [
+          507,
+          232
+        ],
+        [
+          404,
+          232
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d31c5f0cb0083b94046cd05e83474493f41064f8435373c9bc03ac7225e57def",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.422739+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.020003342245989306,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d31c5f0cb0083b94046cd05e83474493f41064f8435373c9bc03ac7225e57def"
+      }
+    },
+    {
+      "id": "ML04",
+      "polygon": [
+        [
+          401,
+          238
+        ],
+        [
+          504,
+          238
+        ],
+        [
+          504,
+          281
+        ],
+        [
+          401,
+          281
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "3298be7f6ec44ced5c56b72578814229f8721bcd6658591793a13faabf523e78",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML05",
+      "polygon": [
+        [
+          401,
+          289
+        ],
+        [
+          504,
+          289
+        ],
+        [
+          504,
+          332
+        ],
+        [
+          401,
+          332
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d67cbc27be426536b154431b8ef6232c2ea246acbb54cde249e71ef90333b0e6",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML06",
+      "polygon": [
+        [
+          402,
+          338
+        ],
+        [
+          505,
+          338
+        ],
+        [
+          505,
+          381
+        ],
+        [
+          402,
+          381
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e3a7509d05d80ea433540765d6da44a2e24072ddc1ac7e9ffe9f968c12aca3c1",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML07",
+      "polygon": [
+        [
+          404,
+          381
+        ],
+        [
+          507,
+          381
+        ],
+        [
+          507,
+          424
+        ],
+        [
+          404,
+          424
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "8545d079cec60f4f2996afcee972c1390870fdbe43b1d3bef6fcc88350992546",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML08",
+      "polygon": [
+        [
+          405,
+          427
+        ],
+        [
+          508,
+          427
+        ],
+        [
+          508,
+          470
+        ],
+        [
+          405,
+          470
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "0747df2842af5c2fac1a960f953ed5a43246924c54f9de7f4d79c6d9e67ea24f",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML10",
+      "polygon": [
+        [
+          406,
+          525
+        ],
+        [
+          509,
+          525
+        ],
+        [
+          509,
+          568
+        ],
+        [
+          406,
+          568
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e78c77dc48067d0884322dcd0c9142ec6481dc23463d2812673819480ccd1f73",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "ML11",
+      "polygon": [
+        [
+          402,
+          569
+        ],
+        [
+          505,
+          569
+        ],
+        [
+          505,
+          612
+        ],
+        [
+          402,
+          612
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "53bc916354a5fa7aeba8179db6d7bc4cf93da76cff3dcfa2a0e8f4a4c7b2a6e7",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.022082733443027563,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "53bc916354a5fa7aeba8179db6d7bc4cf93da76cff3dcfa2a0e8f4a4c7b2a6e7"
+      }
+    },
+    {
+      "id": "ML12",
+      "polygon": [
+        [
+          407,
+          619
+        ],
+        [
+          510,
+          619
+        ],
+        [
+          510,
+          662
+        ],
+        [
+          407,
+          662
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "95b71be924c4934f6b7b3acb0242a8417292507e4de0f19c2bfff9a2000a68a5",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR01",
+      "polygon": [
+        [
+          514,
+          92
+        ],
+        [
+          617,
+          92
+        ],
+        [
+          617,
+          135
+        ],
+        [
+          514,
+          135
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "66e26fe31a6dda75583ba4c32640a48fd20a7eb2b646b1cb31247698362fcf3c",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR02",
+      "polygon": [
+        [
+          512,
+          138
+        ],
+        [
+          615,
+          138
+        ],
+        [
+          615,
+          181
+        ],
+        [
+          512,
+          181
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "9d17cad18c6cd6a62b90af8b15c1ab5260d54a689441ff2962e6a80030934658",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR03",
+      "polygon": [
+        [
+          514,
+          187
+        ],
+        [
+          617,
+          187
+        ],
+        [
+          617,
+          230
+        ],
+        [
+          514,
+          230
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "7710e0596299b78150559dd1c3707cfc0ff2aa521b7a2490cd3efe682d7b1c4e",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR04",
+      "polygon": [
+        [
+          511,
+          236
+        ],
+        [
+          614,
+          236
+        ],
+        [
+          614,
+          279
+        ],
+        [
+          511,
+          279
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "c5172cfb6cd4429f118e41c5da7645ce2bf9ea4e03ad8d021938628775ecaea6",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR05",
+      "polygon": [
+        [
+          511,
+          284
+        ],
+        [
+          614,
+          284
+        ],
+        [
+          614,
+          327
+        ],
+        [
+          511,
+          327
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "5b5acbf22a2e5deed2ed1fbf336fb0d8bbdc9da2987089094976ccb24024fb7c",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.0157851707116413,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "5b5acbf22a2e5deed2ed1fbf336fb0d8bbdc9da2987089094976ccb24024fb7c"
+      }
+    },
+    {
+      "id": "MR06",
+      "polygon": [
+        [
+          513,
+          329
+        ],
+        [
+          616,
+          329
+        ],
+        [
+          616,
+          372
+        ],
+        [
+          513,
+          372
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "1bc6348941c0b61414b3781b0be09d1702b06b82c885510f8c4cc586313216b4",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR07",
+      "polygon": [
+        [
+          510,
+          380
+        ],
+        [
+          613,
+          380
+        ],
+        [
+          613,
+          423
+        ],
+        [
+          510,
+          423
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d65f636a1be718ceea94e746dda6a4fb933b99547859570db78bf8be726e4c58",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR08",
+      "polygon": [
+        [
+          511,
+          426
+        ],
+        [
+          614,
+          426
+        ],
+        [
+          614,
+          469
+        ],
+        [
+          511,
+          469
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "bc52580cff533c8b2121765bc6baeb41b7184f1e7e9b548b812fd8a57203fdff",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.015625771287535995,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "bc52580cff533c8b2121765bc6baeb41b7184f1e7e9b548b812fd8a57203fdff"
+      }
+    },
+    {
+      "id": "MR10",
+      "polygon": [
+        [
+          513,
+          524
+        ],
+        [
+          616,
+          524
+        ],
+        [
+          616,
+          567
+        ],
+        [
+          513,
+          567
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "4b8972914bc81ce85279f407ae05e542341bac3d2933d0cfd5f569058f6ac809",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.017264500205676676,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "4b8972914bc81ce85279f407ae05e542341bac3d2933d0cfd5f569058f6ac809"
+      }
+    },
+    {
+      "id": "MR11",
+      "polygon": [
+        [
+          513,
+          568
+        ],
+        [
+          616,
+          568
+        ],
+        [
+          616,
+          611
+        ],
+        [
+          513,
+          611
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "2cb03d7630a83533b9b8b0d4ff0a777658ba49c882a8f2088d845a4efd3ba5f3",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "MR12",
+      "polygon": [
+        [
+          513,
+          619
+        ],
+        [
+          616,
+          619
+        ],
+        [
+          616,
+          662
+        ],
+        [
+          513,
+          662
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "c044a6ead0c374282fa5307709731390516b6f43959bf0b5dd0706e44810571a",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "EL01",
+      "polygon": [
+        [
+          751,
+          87
+        ],
+        [
+          854,
+          87
+        ],
+        [
+          854,
+          130
+        ],
+        [
+          751,
+          130
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "eaec963d594335388a5b62293a69079e7e456f56430f2630929f35c59e459a4c",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "EL02",
+      "polygon": [
+        [
+          751,
+          136
+        ],
+        [
+          854,
+          136
+        ],
+        [
+          854,
+          179
+        ],
+        [
+          751,
+          179
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "11470ea0115828a6ddaa3c56cb276cbe59860af5a61040c59bc546b5ddccc1ad",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "EL03",
+      "polygon": [
+        [
+          750,
+          188
+        ],
+        [
+          853,
+          188
+        ],
+        [
+          853,
+          231
+        ],
+        [
+          750,
+          231
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "2f3369d041401c1f5d5d26eea161fb64c16a659544bfe2016560ecdc50db2047",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "EL04",
+      "polygon": [
+        [
+          754,
+          232
+        ],
+        [
+          857,
+          232
+        ],
+        [
+          857,
+          275
+        ],
+        [
+          754,
+          275
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "b6157fd404f341097b2d1daf3c31e6cbf3bdef4fee38ede7c40829232db5de22",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "EL05",
+      "polygon": [
+        [
+          752,
+          276
+        ],
+        [
+          855,
+          276
+        ],
+        [
+          855,
+          319
+        ],
+        [
+          752,
+          319
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "afc6625c3eabbea3573300f4fc3cc15d9ca285c79aae651ca47de2fa85a95bc1",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.424046+00:00"
+      }
+    },
+    {
+      "id": "E01",
+      "polygon": [
+        [
+          751,
+          327
+        ],
+        [
+          854,
+          327
+        ],
+        [
+          854,
+          370
+        ],
+        [
+          751,
+          370
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000288.png",
+      "calibration": {
+        "status": "calibrated",
+        "reason": null,
+        "vacant_max": 0.008256375976964212,
+        "occupied_min": 0.13365881667352256,
+        "vacant_count": 5,
+        "occupied_count": 5,
+        "reference_pixel_hash": "706c67a724c3a5d33e267b036339d6110f6d5bcd2c375300a65d5fbad828e489",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "9e0ee2f6b61deab397ef6fa16e0bdfd1644fe9cbb334ae74153148b128df902f",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "0de9b600ae769002ef3d14a2dd583007bd698829f80251ca1e8e60217956ba20",
+          "16018ff5aa60c6e9b57bf9ae03251796b4d405662fa987219ad7daf898bceeaf",
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "41ea51324a407cd7a303cabf034c45a2c1486d0119dba757b43f9b6d001d8dee",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "5d99385a7b4b17b03daa742f9d16f885338895a0a725ff16be2917d83badd6b2",
+          "9e695b7a9f7bd306573d5d2d97ebb854debeea0b9b384f49d93dd37f64e4d0cb",
+          "cc23031f3e03ef4a8fdded10b7ca23ac5c775a78398878a3e8dfc1945365d663",
+          "e9c5553d5b4073400fbbb16be7793a42b17f7379df43bfa43bb0bc209845923e",
+          "f68043a72d9944e960970f2d929075f725b4cb071105a546cad69d282a9b4e85"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.01738456396544632,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "0de9b600ae769002ef3d14a2dd583007bd698829f80251ca1e8e60217956ba20",
+          "16018ff5aa60c6e9b57bf9ae03251796b4d405662fa987219ad7daf898bceeaf",
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "41ea51324a407cd7a303cabf034c45a2c1486d0119dba757b43f9b6d001d8dee",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "5d99385a7b4b17b03daa742f9d16f885338895a0a725ff16be2917d83badd6b2",
+          "9e695b7a9f7bd306573d5d2d97ebb854debeea0b9b384f49d93dd37f64e4d0cb",
+          "cc23031f3e03ef4a8fdded10b7ca23ac5c775a78398878a3e8dfc1945365d663",
+          "e9c5553d5b4073400fbbb16be7793a42b17f7379df43bfa43bb0bc209845923e",
+          "f68043a72d9944e960970f2d929075f725b4cb071105a546cad69d282a9b4e85"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "706c67a724c3a5d33e267b036339d6110f6d5bcd2c375300a65d5fbad828e489",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "9e0ee2f6b61deab397ef6fa16e0bdfd1644fe9cbb334ae74153148b128df902f"
+      }
+    },
+    {
+      "id": "EL07",
+      "polygon": [
+        [
+          752,
+          377
+        ],
+        [
+          855,
+          377
+        ],
+        [
+          855,
+          420
+        ],
+        [
+          752,
+          420
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "03c512465f7695f5104b4bdc9df94902410f66c9d3ddcf5b0762b3f76af03dba",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.03135335252982312,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "03c512465f7695f5104b4bdc9df94902410f66c9d3ddcf5b0762b3f76af03dba"
+      }
+    },
+    {
+      "id": "EL08",
+      "polygon": [
+        [
+          757,
+          426
+        ],
+        [
+          860,
+          426
+        ],
+        [
+          860,
+          469
+        ],
+        [
+          757,
+          469
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "7f973c55e133fd69fa7f67228c7875c0a6bebf610e13f2250a30c827997c8f2d",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "EL09",
+      "polygon": [
+        [
+          753,
+          472
+        ],
+        [
+          856,
+          472
+        ],
+        [
+          856,
+          515
+        ],
+        [
+          753,
+          515
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000648.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "d4da9b7a9c4de8afa052d4ae16cc31932ca2b66419d4432a1ced31d89ec86d42",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "54913687b4c75f49b7d977dc72cfac970b612d8de81661ea9b9548eb6afddb5f",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "8731805a25e2571220f91edae2da1aec8bfff4bee1871101dddd8c608102cbde",
+          "8bceb79fb1168dec7bd517fdaee25b553e246f42ae86af7f6d6d1c6c55f35378",
+          "aef84a9e707fd0b682b749d31d817a5d8b6c4d0ac21afca40504adaefb774848",
+          "cb88d52706040ef0979879131b697ae470c0151fa3249e623771328c8bd1ef15"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.01446266968325792,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "8731805a25e2571220f91edae2da1aec8bfff4bee1871101dddd8c608102cbde",
+          "8bceb79fb1168dec7bd517fdaee25b553e246f42ae86af7f6d6d1c6c55f35378",
+          "aef84a9e707fd0b682b749d31d817a5d8b6c4d0ac21afca40504adaefb774848",
+          "cb88d52706040ef0979879131b697ae470c0151fa3249e623771328c8bd1ef15"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "d4da9b7a9c4de8afa052d4ae16cc31932ca2b66419d4432a1ced31d89ec86d42",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "54913687b4c75f49b7d977dc72cfac970b612d8de81661ea9b9548eb6afddb5f"
+      }
+    },
+    {
+      "id": "EL10",
+      "polygon": [
+        [
+          757,
+          518
+        ],
+        [
+          860,
+          518
+        ],
+        [
+          860,
+          561
+        ],
+        [
+          757,
+          561
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d4a7876a21248a184261bc177103580168a58871ba71b6630e8cb33c7b1c3560",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "EL11",
+      "polygon": [
+        [
+          760,
+          573
+        ],
+        [
+          863,
+          573
+        ],
+        [
+          863,
+          616
+        ],
+        [
+          760,
+          616
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "7802a11fd24a73fa897bb9a5ecaa309182c0fb9d49de4628c75c6e68f22fd962",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.030382558617852735,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "7802a11fd24a73fa897bb9a5ecaa309182c0fb9d49de4628c75c6e68f22fd962"
+      }
+    },
+    {
+      "id": "EL12",
+      "polygon": [
+        [
+          760,
+          616
+        ],
+        [
+          863,
+          616
+        ],
+        [
+          863,
+          659
+        ],
+        [
+          760,
+          659
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d3eeaa8352f83fe91ac241dd771b4fdc103f7ee45d11f53347ff1f6b73ec4194",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER02",
+      "polygon": [
+        [
+          892,
+          141
+        ],
+        [
+          995,
+          141
+        ],
+        [
+          995,
+          184
+        ],
+        [
+          892,
+          184
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e8dfcc8db9792f6b754405675cc7b5ac4d8016b100e41c8025556ce430c3f58c",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.030233700123406006,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e8dfcc8db9792f6b754405675cc7b5ac4d8016b100e41c8025556ce430c3f58c"
+      }
+    },
+    {
+      "id": "ER03",
+      "polygon": [
+        [
+          892,
+          190
+        ],
+        [
+          995,
+          190
+        ],
+        [
+          995,
+          233
+        ],
+        [
+          892,
+          233
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "d42e8883ff20d806f33486ebc87a8c8cef73af3fb0907a0964bcc39a9e04db89",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER04",
+      "polygon": [
+        [
+          892,
+          235
+        ],
+        [
+          995,
+          235
+        ],
+        [
+          995,
+          278
+        ],
+        [
+          892,
+          278
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "eb2bc21e3cafdc5d0b98ed99d71807aa53ee20a672c03ed086ddde92a714a075",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER05",
+      "polygon": [
+        [
+          895,
+          284
+        ],
+        [
+          998,
+          284
+        ],
+        [
+          998,
+          327
+        ],
+        [
+          895,
+          327
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "84bb1f6aa955cee72496d3a04bbc169b21235967ac41a701df1e79c728bdd841",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER06",
+      "polygon": [
+        [
+          897,
+          330
+        ],
+        [
+          1000,
+          330
+        ],
+        [
+          1000,
+          373
+        ],
+        [
+          897,
+          373
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "9495bae2cdc9cc2dd9233da20dd3a273f6ec7f700ae6d00535b968068007ca22",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER07",
+      "polygon": [
+        [
+          898,
+          374
+        ],
+        [
+          1001,
+          374
+        ],
+        [
+          1001,
+          417
+        ],
+        [
+          898,
+          417
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ab82c97ac9734b049744d29481ea7da3ee22595d6d26d9564dc0445daf7eb9c7",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER08",
+      "polygon": [
+        [
+          901,
+          424
+        ],
+        [
+          1004,
+          424
+        ],
+        [
+          1004,
+          467
+        ],
+        [
+          901,
+          467
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ffb57791367e372c5526108a78439a98b260997363067b9cd4fde1d5ec76d3cf",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER09",
+      "polygon": [
+        [
+          903,
+          474
+        ],
+        [
+          1006,
+          474
+        ],
+        [
+          1006,
+          517
+        ],
+        [
+          903,
+          517
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "0bdd54200bb91c6df7ab9bba0bd8893e2c6e53ca2d839d8c9085f72ec17097ba",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.022521081859317154,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "0bdd54200bb91c6df7ab9bba0bd8893e2c6e53ca2d839d8c9085f72ec17097ba"
+      }
+    },
+    {
+      "id": "ER10",
+      "polygon": [
+        [
+          899,
+          522
+        ],
+        [
+          1002,
+          522
+        ],
+        [
+          1002,
+          565
+        ],
+        [
+          899,
+          565
+        ]
+      ],
+      "reference_image": "frames/overhead-1-000000.png",
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 5,
+        "occupied_count": 0,
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e471f8e63c5b5bfb2d582bf934bf14d6dbb067a97e656a5f5880c16d07cb4d48",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "session_ids": [
+          "overhead-1"
+        ],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      },
+      "vehicle_empty_match": {
+        "max_difference": 0.024243624023035787,
+        "vacant_examples": 5,
+        "basis": "reviewed_vacant_only_heuristic_not_two_state_calibration",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [
+          "1cf795112d71b01baba4833a8126b5c519c349eb5b34fe53d32f224b49ea5ad9",
+          "2cbbe40ed3bbeecdb1d39c9555f2b8097ddf92ce0348506d39500bf5e9ea5cc2",
+          "520bc70fe843d37b5e0fb4ebd94365c7de6603473e194f0f0f79049b23898672",
+          "b6ead92d3cc503a784bd49dc4b7562f6987dd3c5d1c2b1bc56c8f74ed3044370",
+          "edd408ebf93eedba70a6f69e5518c8fc4b595cdb4fcc2f066b3c329169dd0704"
+        ],
+        "additional_reference_hashes": [],
+        "reference_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "e471f8e63c5b5bfb2d582bf934bf14d6dbb067a97e656a5f5880c16d07cb4d48"
+      }
+    },
+    {
+      "id": "ER11",
+      "polygon": [
+        [
+          900,
+          576
+        ],
+        [
+          1003,
+          576
+        ],
+        [
+          1003,
+          619
+        ],
+        [
+          900,
+          619
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "dc5de0116ca7298e7154a40b2d9d4c3daa771a54f0d4f7d29da0a34107b88468",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    },
+    {
+      "id": "ER12",
+      "polygon": [
+        [
+          900,
+          620
+        ],
+        [
+          1003,
+          620
+        ],
+        [
+          1003,
+          663
+        ],
+        [
+          900,
+          663
+        ]
+      ],
+      "reference_image": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reason": "need_five_samples_per_state",
+        "vacant_count": 0,
+        "occupied_count": 0,
+        "reference_pixel_hash": null,
+        "setup_pixel_hash": "e9c7d4773c649c530e0300da26b30d4f868e9688cd75bf28fe3f198658a819f2",
+        "polygon_signature": "ab103d55fd2445bf710d61674e15817a68638cec992df238ae71159b1166b24b",
+        "preprocessing": "gray-gaussian-5x5-sigma0-v1",
+        "sample_pixel_hashes": [],
+        "session_ids": [],
+        "created_at": "2026-09-20T17:08:28.425041+00:00"
+      }
+    }
+  ]
+}

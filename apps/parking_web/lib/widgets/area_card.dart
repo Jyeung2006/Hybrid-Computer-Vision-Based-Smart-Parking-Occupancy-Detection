@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/area_labels.dart';
 import '../data/parking_snapshot.dart';
 import '../theme.dart';
 
@@ -71,14 +72,22 @@ class _AreaCardState extends State<AreaCard> {
                       ),
                       const SizedBox(height: 15),
                       Text(
-                        area.name,
+                        area.displayName,
                         style: const TextStyle(
                           fontSize: 22,
                           fontWeight: FontWeight.w800,
                           letterSpacing: -.5,
+                          color: ParkingColors.navy,
                         ),
                       ),
                       const SizedBox(height: 2),
+                      Text(
+                        area.viewDescription,
+                        style: const TextStyle(
+                          fontSize: 12,
+                          color: ParkingColors.muted,
+                        ),
+                      ),
                       Text(
                         '${area.capacity} total spaces',
                         style: const TextStyle(
@@ -104,7 +113,7 @@ class _AreaCardState extends State<AreaCard> {
             const SizedBox(height: 24),
             Semantics(
               label:
-                  '${area.name}: ${area.available} spaces left, ${area.occupied} of ${area.capacity} occupied',
+                  '${area.displayName}: ${area.available} spaces left, ${area.occupied} of ${area.capacity} occupied',
               excludeSemantics: true,
               child: Wrap(
                 crossAxisAlignment: WrapCrossAlignment.center,
@@ -143,7 +152,7 @@ class _AreaCardState extends State<AreaCard> {
               borderRadius: BorderRadius.circular(10),
               child: Semantics(
                 label:
-                    '${area.name}: ${area.occupied} occupied, ${area.available} vacant, ${area.unresolved} unresolved',
+                    '${area.displayName}: ${area.occupied} occupied, ${area.available} vacant, ${area.unresolved} unresolved',
                 child: SizedBox(
                   height: 7,
                   child: Row(
@@ -222,7 +231,7 @@ class _AreaCardState extends State<AreaCard> {
               Padding(
                 padding: const EdgeInsets.only(top: 12),
                 child: Text(
-                  '${area.recordingId} · sample ${area.sampleSeconds?.toStringAsFixed(0)}s\nAnalyzed ${_localTime(area.processedAt!)} (local)',
+                  '${recordingLabel(area.recordingId!)} · sample ${area.sampleSeconds?.toStringAsFixed(0)}s\nAnalyzed ${_localTime(area.processedAt!)} (local)',
                   style: const TextStyle(
                     fontSize: 11,
                     height: 1.7,

@@ -1,0 +1,50 @@
+SPOTLENS SOURCE CODE
+Hybrid Computer Vision Based Smart Parking Occupancy Detection
+Ng Ji Yeung, 23026479, Capstone Project 2
+
+WHAT IS IN THIS FOLDER
+main.py               Starts the desktop program (video and accuracy review)
+src/parking_probe/    Detection code (Reference, MOG2, MobileNet-SSD, YOLOv8s) and the website backend
+apps/parking_web/     Website source code (Flutter)
+presets/              Saved bay outlines and calibration settings
+assets/models/        YOLOv8s models
+assets/ (the rest)    Preview images and reviewed empty-bay images
+data/models/          MobileNet-SSD model
+data/chad/, data/chad-views/, data/other-parking/
+                      Public sample recordings that the system analyses
+data/overhead-all/    Prepared calibration for the Overhead recording. Keep it, because the program does not fully recreate it.
+data/adminbeta/       Smaller copies of five recordings for the website's review page
+runs/areas/           One saved result set (29 September 2026), so the website has results to show at first start
+tests/                Automated Python tests
+checks/               Extra evaluation scripts. Some need the PKLot dataset or older result files, which are not included.
+scripts/              Packaging, model export and server deployment files
+third_party/          Licences of the models and the CHAD dataset
+README.md             Full installation and running guide
+PROJECT_DOCUMENTATION.md   Full development record
+
+WHAT YOU NEED
+Windows with 64-bit Python 3.12 (including Tcl/Tk).
+Flutter 3.44.6 is needed only for the website.
+
+RUN THE DESKTOP PROGRAM (PowerShell, inside this folder)
+1.  ./setup.ps1
+2.  ./.venv/Scripts/python.exe main.py
+The first start takes longer because the calibration files are prepared from the recordings.
+
+RUN THE WEBSITE (after step 1 above)
+1.  cd apps/parking_web
+2.  flutter pub get
+3.  cd ../..
+4.  ./apps/parking_web/run-web.ps1
+5.  Open http://127.0.0.1:8765/
+    The recording review page is at http://127.0.0.1:8765/#/adminbeta
+
+RUN THE TESTS
+./.venv/Scripts/python.exe -m pytest -q
+
+NOT INCLUDED
+Python environment, website build output, the calibration files of the CHAD cameras and older result runs. The setup and the website build create the first two again, and the program prepares the CHAD calibration at the first start.
+The "spotlens" upload package mentioned in README.md is also not included. It is a generated copy of the same system for the web server.
+
+PASSWORDS
+No password or key is needed to run the system locally. The optional server login is set through the empty fields in scripts/spotlens/.env.example.

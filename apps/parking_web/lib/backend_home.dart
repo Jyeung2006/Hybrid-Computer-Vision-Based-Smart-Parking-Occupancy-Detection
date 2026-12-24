@@ -87,7 +87,7 @@ class _BackendHomeState extends State<BackendHome> {
                       initialValue: controller.selectedRecording,
                       isExpanded: true,
                       decoration: const InputDecoration(
-                        labelText: 'CHAD · Camera 1',
+                        labelText: 'Parking Area A · Camera 1',
                         filled: true,
                         fillColor: Colors.white,
                         contentPadding: EdgeInsets.symmetric(

@@ -1,3 +1,4 @@
+import 'data/area_labels.dart';
 import 'dart:async';
 import 'dart:convert';
 
@@ -214,7 +215,7 @@ class _ReplayPageState extends State<ReplayPage> {
                               crossAxisAlignment: WrapCrossAlignment.center,
                               children: [
                                 SizedBox(
-                                  width: 210,
+                                  width: 300,
                                   child: DropdownButtonFormField<String>(
                                     initialValue: _selected,
                                     isExpanded: true,
@@ -222,27 +223,18 @@ class _ReplayPageState extends State<ReplayPage> {
                                       labelText: 'Historical recording',
                                       border: OutlineInputBorder(),
                                     ),
-                                    items: const [
-                                      DropdownMenuItem(
-                                        value: 'chad-1',
-                                        child: Text('CHAD · Recording 1'),
-                                      ),
-                                      DropdownMenuItem(
-                                        value: 'chad-2',
-                                        child: Text('CHAD · Recording 2'),
-                                      ),
-                                      DropdownMenuItem(
-                                        value: 'chad-3',
-                                        child: Text('CHAD · Recording 3'),
-                                      ),
-                                      DropdownMenuItem(
-                                        value: 'chad-4',
-                                        child: Text('CHAD · Recording 4'),
-                                      ),
-                                      DropdownMenuItem(
-                                        value: 'overhead-1',
-                                        child: Text('Overhead · Recording 1'),
-                                      ),
+                                    items: [
+                                      for (final id in const [
+                                        'chad-1',
+                                        'chad-2',
+                                        'chad-3',
+                                        'chad-4',
+                                        'overhead-1',
+                                      ])
+                                        DropdownMenuItem(
+                                          value: id,
+                                          child: Text(recordingLabel(id)),
+                                        ),
                                     ],
                                     onChanged: running
                                         ? null
@@ -291,7 +283,7 @@ class _ReplayPageState extends State<ReplayPage> {
                             if (data?['source_id'] != null) ...[
                               const SizedBox(height: 6),
                               Text(
-                                '${data!['source_id']} · video position ${((data['replay_seconds'] as num?)?.toStringAsFixed(0) ?? '—')} s'
+                                '${recordingLabel(data!['source_id'] as String)} · video position ${((data['replay_seconds'] as num?)?.toStringAsFixed(0) ?? '—')} s'
                                 ' · processed ${data['last_processed_at'] ?? '—'}',
                                 style: const TextStyle(
                                   color: ParkingColors.muted,

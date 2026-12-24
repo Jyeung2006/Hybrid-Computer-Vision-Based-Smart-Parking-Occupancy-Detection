@@ -1,0 +1,22 @@
+# Alternative when OpenResty is attached to the external 1panel-network.
+# Use ONE of the 1Panel compose files, not both.
+services:
+  spotlens:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spotlens-backend
+    restart: unless-stopped
+    environment:
+      SPOTLENS_HOST: 0.0.0.0
+      PORT: "8765"
+      SPOTLENS_ORIGINS: https://spotlens.cc,http://spotlens-backend:8765
+    volumes:
+      - spotlens-runs:/app/runs
+    networks:
+      - 1panel-network
+volumes:
+  spotlens-runs:
+networks:
+  1panel-network:
+    external: true

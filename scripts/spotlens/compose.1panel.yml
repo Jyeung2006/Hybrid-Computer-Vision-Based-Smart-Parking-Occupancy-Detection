@@ -1,0 +1,18 @@
+# Select this file through 1Panel Composes -> Create -> Path Selection.
+# Use when OpenResty's inspected Network Mode is host.
+services:
+  spotlens:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spotlens-backend
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      SPOTLENS_HOST: 127.0.0.1
+      PORT: "8765"
+      SPOTLENS_ORIGINS: https://spotlens.cc,http://127.0.0.1:8765
+    volumes:
+      - spotlens-runs:/app/runs
+volumes:
+  spotlens-runs:

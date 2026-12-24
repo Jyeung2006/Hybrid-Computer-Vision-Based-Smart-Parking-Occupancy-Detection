@@ -92,7 +92,7 @@ cd ../..
 
 Open **http://127.0.0.1:8765/**. Keep the terminal running. The script builds Flutter and starts the Python website/API host on the same address.
 
-**What you see:** the browser shows a circular occupancy chart and CHAD/Overhead availability cards from recorded Python Final results. A recording selector, **Run new analysis**, and **Open replay demo** are available. The replay page shows individual bays, source time, decision source, and confirmed/provisional/stale states.
+**What you see:** the browser shows a circular occupancy chart and availability cards for **Parking Area A** (nine spaces, angled camera view) and **Parking Area B** (69 spaces, top-down camera view), using recorded Python Final results. These display names correspond to the original CHAD Camera 1 and Overhead sources; backend IDs and historical dataset names remain unchanged. A recording selector, **Run new analysis**, and **Open replay demo** are available. The replay page shows individual bays, source time, decision source, and confirmed/provisional/stale states.
 
 To reuse an existing web build:
 
@@ -107,6 +107,16 @@ If port 8765 is occupied, use `-Port 8766` and open `http://127.0.0.1:8766/`. If
 ```
 
 Open **`apps/parking_web/lib/main.dart`** to edit the Flutter application. A standalone `flutter run`/static server does not supply the Python `/api/` routes; use the connected launch command to show real recorded data.
+
+## Recorded admin beta viewer
+
+After starting the connected website, type **http://127.0.0.1:8765/adminbeta** manually. On the deployed website, use **https://spotlens.cc/adminbeta**. No authentication or homepage link is added.
+
+The recording appears above the synchronized per-bay Reference, MOG2, MobileNet + empty, YOLOv8 and Final results. Select a bay in the recording or table to inspect its evidence. Playback uses saved three-second samples; it does not start inference or claim live availability. **Run new analysis** explicitly runs the existing worker. The existing replay view is at `/replay`; old `/#/replay` bookmarks still work.
+
+The delivered package includes five browser-compatible review videos. To regenerate them after changing source videos or presets, run `./.venv/Scripts/python.exe scripts/prepare_admin_media.py --ffmpeg <path-to-ffmpeg>` with FFmpeg supporting `libx264`, then rebuild Flutter. FFmpeg is an offline preparation tool, not a requirement for the deployed API. Original model inputs are preserved.
+
+For the upload ZIP, exact OpenResty rules, container rebuild commands and rollback instructions, follow the [adminbeta 1Panel update guide](PROJECT_DOCUMENTATION.md#adminbeta-1panel-update).
 
 ## Results and project structure
 

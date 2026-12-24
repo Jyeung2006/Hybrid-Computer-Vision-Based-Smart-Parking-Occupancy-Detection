@@ -1,12 +1,12 @@
 # Spotlens project documentation
 
-Updated **5 October 2026** (Malaysia). This is the single reference for implementation, experiments, deployment, attribution and work history. Installation and IDE entry points are in [README.md](README.md).
+Updated **5 November 2026** (Malaysia). This is the single reference for implementation, experiments, deployment, attribution and work history. Installation and IDE entry points are in [README.md](README.md).
 
 ## Current operating guide
 
 The visualization version launches from `main.py`; the connected Flutter preview launches with `apps/parking_web/run-web.ps1`. The production policy is OpenCV-first: matching or sole definite Reference/MOG2 evidence settles a bay; opposite definite results request YOLO; two unresolved classic results use MobileNet plus reviewed-empty evidence before selective YOLO. Qualifying YOLO vehicles establish occupied. A valid unresolved result can be provisional occupied, while failed/unusable frames remain unknown. Passing people are not parking occupancy. Current recordings/replay do not establish live availability or independently measured target-site accuracy.
 
-Website capacity is 9 CHAD Camera 1 bays and 69 Overhead bays, from separate periods. The public-host connection was verified on **2 October**, with a separate failed analysis job documented below. That historical observation has not been rechecked as part of this documentation/storage task.
+Website capacity is nine spaces in **Parking Area A** (angled camera view, original CHAD Camera 1 recordings) and 69 spaces in **Parking Area B** (top-down camera view, original Overhead recording), from separate periods. These are presentation aliases; the source identifiers remain unchanged. The public-host connection was verified on **2 October**, with a separate failed analysis job documented below. The public server has not been rechecked or updated as part of the 5 November naming change.
 
 ## How to use the consolidated record
 
@@ -19,6 +19,7 @@ Website capacity is 9 CHAD Camera 1 bays and 69 Overhead bays, from separate per
 - [Attribution and licenses](#attribution-and-licenses)
 - [Complete earlier work log](#doc-work-log)
 - [Changes after consolidation](#consolidated-change-log)
+- [Adminbeta recording viewer and 1Panel update](#adminbeta-1panel-update)
 
 The detailed records retain their original dates, outcomes, examples, source citations and limitations. **Earlier algorithms, demo-only screens, withdrawn audits and old commands are historical**, even where the original document said “current.” Use the operating guide/README for today's entry points and the OpenCV-first section for active decisions. Preservation is not endorsement of obsolete behavior. Source Markdown links now point to sections in this file; artifact links continue to refer to their original files in the full research workspace. Some historical evidence is excluded from the smaller upload package.
 
@@ -8231,6 +8232,7 @@ The user reported completing the API proxy and successfully retrying the homepag
 Occupancy GET reports recorded mode, 78 mapped / 56 occupied / 22 vacant, with six provisional occupied, CHAD 2/9 occupied and Overhead 54/69 occupied. Replay is idle; both responses keep `live_availability: false`. The latest recorded analysis job `20261001T195144_718482Z` reports failed. CHAD's current source belongs to that recent run, while Overhead retains the packaged run `20260929T033708_733100Z`; connectivity does not prove completion of the complete analysis. The browser helper stopped during navigation toward its error log because it could not reliably determine the URL for policy enforcement. Stopped browser input; the exception cause remains unverified and is documented plainly.
 
 Created the exact requested root file `1panel backend connect guide.md`, explaining the initial inspection/form preparation, user-completed build/proxy, current verification, every configuration value, request flow, button behavior, persistent storage and how to locate the separate failure log. Updated the integration/server-specific guides, copied final documents into the local upload package, and added the named guide to reproducible packaging. No remote settings, model, detector rule, bay mapping or inference job were changed/started during this review.
+
 <!-- END DOCUMENT: WORK_LOG.md -->
 
 ---
@@ -8257,3 +8259,193 @@ Verification completed on 5 October:
 - Updated the VS Code F5 configuration label to “Spotlens visualization — video and accuracy review”; the launcher remains `main.py`. Seven changed Python files parsed successfully, and `git diff --check` passed. Package manifest hashes were refreshed for the two documentation copies and changed report/help modules, retaining historical input hashes and run IDs. Byte-for-byte originals, preservation checks and link-repair evidence remain under `runs/verification/documentation-consolidation/` as JSON rather than extra Markdown.
 
 No classification rule, model weight, polygon or live-data claim was changed. Future implementation and work-history entries belong below this section in this handbook.
+
+### 6 October 2026 — remove unused storage and compress retained developer libraries
+
+The user requested further cleanup without affecting system functions. Measured the complete workspace at **13,327,537,914 bytes (13.33 GB)** before this cleanup. The PKLot archive had already been removed on 5 October and is not counted again. Preserved the user's earlier choice to retain research images, labels, split/provenance records and experimental results.
+
+Removed **693,698,369 bytes (693.70 MB)** of disposable files:
+
+| Removed category | Bytes | Why removal does not affect detection or the website |
+| --- | ---: | --- |
+| Six inactive test-browser profiles | 191,396,770 | Used only for earlier automated preview inspections; no browser process was using them. Kept the saved screenshots. |
+| Flutter test assets and incremental build caches | 83,578,627 | Flutter recreates them when needed. Kept `build/web`, the packaged `public` website, source code, package configuration and fonts. |
+| Python bytecode caches | 187,019,709 | Removed 9,151 `.pyc` files only after checking their corresponding `.py` source files existed. Kept all installed dependencies and runtime libraries. |
+| Duplicate intermediate YOLO ONNX exports | 89,576,509 | Verified the duplicates matched the active ONNX models byte for byte before removing them. Kept active models in `assets/models`, packaged models and original `.pt` checkpoints. The export script can regenerate intermediates. |
+| Five rejected trial recordings | 142,092,199 | The earlier source assessment rejected these clips for the runnable fixed-bay system; source/tests do not consume `data/video-research/*.mp4`. Kept all 54 inspection JPEG/PNG images and the recorded source/rejection explanations. |
+| pytest cache | 34,555 | Recreated automatically by subsequent tests. |
+
+Trial recordings removed: `4707190.mp4`, `8996215.mp4`, `bays.mp4`, `outdoor.mp4`, and `static-outdoor.mp4`, all under `data/video-research/`. No CHAD/Overhead application recording, PKLot image/XML, reviewed reference, preset, experiment result or frozen source was removed. All cleanup paths were checked to remain within this workspace, with reparse points and the separate older checkout excluded. The final deletions used normal file permissions rather than forcing removal.
+
+Applied **ordinary NTFS file compression** to 19 retained PyTorch compiler/linker `.lib` files under `.venv/Lib/site-packages/torch/lib`. Their logical contents still total **859,703,748 bytes**; all 19 before/after SHA-256 hashes match. Their allocated disk space fell by **587,791,434 bytes (587.79 MB)**. The files remain present and readable; DLLs, package source and model-export dependencies remain installed. Only those files were compressed, without changing the operating system's compression setting or enabling compression for future files in their parent directories.
+
+The combination reclaimed approximately **1.28 GB gross**. After accounting for the small verification records and caches regenerated by testing, the measured project reduction is approximately **1.27 GB**. The remaining logical file size was **12,648,857,359 bytes (12.65 GB)** at the verification snapshot; NTFS compression additionally lowers **Size on disk**, while Windows' logical **Size** remains unchanged for compressed files. Retained research data, histories and the working Python environment account for most of the remaining space.
+
+Verification: **47 focused tests passed in 6.86 seconds**, covering the desktop interface, deployment, HTTP API and OpenCV-first routing. Verified all **256 packaged files**, loaded MobileNet and both YOLO profiles, decoded all five bundled recordings, and checked all four recorded-homepage selections for consistent bay/area counts. Results and provisional counts remain the same as the 5 October package check; `live_availability` remains false. Checked **25,391 protected files** for retained paths/sizes, confirmed zero unexpected missing files, retained all trial inspection images, and verified the compressed libraries' content hashes. Small Python/pytest caches reappearing during tests are expected and were distinguished from failed cleanup.
+
+Evidence: [cleanup results](runs/verification/storage-cleanup-20261006/cleanup-results.json), [exact cleanup plan](runs/verification/storage-cleanup-20261006/cleanup-plan.json), [bytecode deletion receipt](runs/verification/storage-cleanup-20261006/bytecode-receipt.json), [runtime tests](runs/verification/storage-cleanup-20261006/runtime-tests.xml), and [package verification](spotlens/verification-results.json). Updated the handbook copy in `spotlens` and refreshed its manifest hash. No detection policy, calibration threshold, bay geometry, frontend behavior, server configuration or accuracy claim changed.
+
+### 13 October 2026 - explaining MobileNet vacancy evidence for the viva
+
+Clarified the existing implementation for the supervisor discussion; no detection rule or model was changed. The branch is **MobileNet-SSD vehicle detection plus reviewed-empty appearance matching**, rather than a neural network trained to classify an empty parking bay. MobileNet extracts image features and SSD produces object classes, scores and bounding boxes; the current implementation retains bus, car and motorbike detections. OpenCV DNN runs the pretrained model locally on the full image and four overlapping crops, each resized to 300 x 300, then removes duplicate boxes.
+
+For bay assignment, the code tests vehicle-box overlap with the mapped polygon and a lower-centre anchor. A unique qualifying assignment with detector score at least 0.65 supports occupied. Detections retained from 0.25 can block vacancy through overlap even when they do not qualify as occupied. Ambiguous vehicle overlap remains uncertain; a configured occluded bay remains unknown.
+
+For vacancy, OpenCV converts the current image and reviewed empty reference images to grayscale, applies a 5 x 5 Gaussian blur, and computes mean absolute pixel difference inside that bay's polygon, divided by 255. With multiple approved empty references it uses the smallest difference. Vacancy requires a valid usable frame, an eligible reviewed-empty reference/tolerance, a difference at or below the bay's tolerance, and no assigned or ambiguously overlapping detected vehicle. No detection alone is insufficient. The empty tolerance is an experimental one-sided heuristic, not the separate Reference branch's two-state calibration: at least five distinct aligned reviewed-vacant examples are needed, with tolerance min(0.04, max(0.012, 1.5 times the 95th-percentile empty difference plus 0.005)); available reviewed occupied evidence overlapping that tolerance rejects it. Reference/setup/polygon hashes protect against reusing evidence for changed geometry.
+
+```mermaid
+flowchart TD
+    A[Valid usable frame and mapped bay] --> B[MobileNet-SSD vehicle detections]
+    A --> C[Compare bay pixels with reviewed empty references]
+    B --> D{Qualifying vehicle assigned to bay?}
+    D -->|Yes| E[Branch occupied]
+    D -->|No| F{Any ambiguous vehicle overlap?}
+    F -->|Yes| G[Branch uncertain]
+    F -->|No| H{Eligible empty match within bay tolerance?}
+    C --> H
+    H -->|Yes| I[Branch vacant: MobileNet plus reviewed empty]
+    H -->|No| G
+```
+
+The OpenCV-first decision policy uses this branch when both Reference and MOG2 are unresolved. An opposing pair of definite Reference/MOG2 results goes directly to selective YOLO conflict checking; MobileNet does not override an already resolved classic result. A definite MobileNet branch result skips YOLO for that bay. Branch uncertainty proceeds to YOLO and the existing guarded/provisional rules. The branch's direct vacancy test does not itself require three observations; replay's separate confirmation layer controls when vacancy is advertised.
+
+Suggested viva explanation: "I use a pretrained MobileNet-SSD model to look for vehicles, then combine that with an OpenCV comparison to reviewed empty images of each mapped bay. If the bay looks sufficiently similar to its empty reference and no vehicle is assigned to or ambiguously overlaps it, the branch reports vacant. A missed vehicle detection alone never proves vacancy. This is supplementary evidence when Reference and MOG2 cannot decide."
+
+Limitations: shadows, illumination change, misalignment, occlusion and missed small vehicles can affect this evidence. A person is not an occupied vehicle, so a small passing obstruction may still fit the empty tolerance; this does not prove the hidden area is vehicle-free. Neither the object detector score nor one minus the appearance difference is a calibrated parking-vacancy probability. The pretrained model was not newly trained on this project's empty bays. Verified explanation against `src/parking_probe/vehicle.py`, `view_presets.py`, `vision.py` and `opencv_first.py`. Documentation only; no application tests were rerun. Updated the existing upload-package handbook and its manifest entry rather than creating another Markdown file.
+
+<a id="adminbeta-1panel-update"></a>
+
+## 2 November 2026 — Adminbeta recording viewer and 1Panel update
+
+### What changed and how the viewer works
+
+`/adminbeta` is a public beta inspection page in the same Flutter application as the driver homepage. There is no login and no homepage button leading to it. Type the address manually. It shows one selected historical recording above its bay-level data, with the same Manrope typeface, blue buttons, navy text, rounded white cards and background as the homepage. The five available sources are CHAD Camera 1 recordings 1–4 and the Overhead recording. Sources are never combined into a simultaneous count on this page.
+
+The browser plays a prepared H.264 MP4 smoothly. A separate validated timeline supplies Reference, MOG2, MobileNet + empty, YOLOv8 and Final states, source, reason, scores and processing durations. The table, markings and count cards use the same selected sample. A sample can be displayed only when its **actual decoded video timestamp** is at or before the player's current position. This matters at 29.97 fps: nominal 3 seconds is decoded at 3.003 seconds, whereas nominal 18 seconds is decoded at about 17.984633 seconds. The viewer must not borrow a future result. A gap exceeding three seconds plus one source frame is unavailable. Invalid samples become unknown rather than being replaced by an earlier definite result. The UI reports run ID, frame ID, sample position and processing date.
+
+The viewer inspects the saved Final result, including its provisional flag. Play/pause and seeking do not run models, increment a guarded-vacancy streak or perform replay confirmation. The separate `/replay` page retains its existing behaviour. `OCCUPIED (P)` is included in occupied counts and visibly distinguished; it is not proof of a detected vehicle. Opening the page, changing recordings and playing video are read-only operations. **Run new analysis** is the explicit action that invokes the existing recorded-analysis worker. A timeline stays pinned to its run until refresh or successful completion of a new analysis.
+
+Review copies are created offline by `scripts/prepare_admin_media.py` with FFmpeg/libx264. CHAD is resized to the existing 1280×720 analysis geometry; Overhead retains 1100×720 and uses the existing guarded frame registration on every frame. FPS, frame count and time positions are preserved; no frames are removed to conceal failures. An alignment failure produces a visibly unavailable frame and is listed in the media manifest so the UI cannot advertise vacancy there. All five delivered copies have zero unavailable frames. Original videos, presets, calibration and detector thresholds remain unchanged. The Overhead source is HEVC, so a browser-friendly H.264 copy avoids relying on HEVC support. Media metadata pins source and preset hashes, dimensions, FPS and output hashes; missing/outdated media produces a preparation message instead of an incorrect overlay.
+
+New APIs are `GET /api/adminbeta/recordings`, `GET /api/adminbeta/recordings/{id}/timeline`, and `GET/HEAD /api/adminbeta/recordings/{id}/video`. The video handler serves only the five registered review copies and supports ordinary, open-ended and suffix byte ranges, HTTP 206 and unsatisfiable-range HTTP 416. It never opens an arbitrary client-supplied filename. JSON is not cached. Models, raw source folders and Python files remain outside static serving. Clean `/adminbeta` and `/replay` paths are supported by the Python host and the supplied OpenResty rules. Old `/#/replay` bookmarks are normalized to `/replay` before Flutter starts. No new authentication layer is introduced; optional pre-existing deployment-wide protection remains configurable as before.
+
+The implementation files are `src/parking_probe/admin_review.py`, the added HTTP routes in `web_server.py`, Flutter `adminbeta_page.dart`, `lib/admin/`, `lib/data/admin_review.dart`, the media preparation script and the incremental package updater. The existing five videos produce 56,312,422 bytes of additional review MP4s, approximately 56.3 MB. Their exact hashes and preparation durations are in `data/adminbeta/manifest.json`. Regenerating a compatible existing copy reuses its cache. The public server does not need FFmpeg at runtime.
+
+The tested Flutter dependency lock resolves `video_player` 2.14.1, `pointer_interceptor` 0.10.1+3 and `web` 1.1.1 on Flutter 3.44.6 / Dart 3.12.2. The embedded browser video originally intercepted mouse events intended for bay polygons; a transparent pointer-interception layer above the video fixes actual browser selection, beyond what a fake-player widget test can establish. Fullscreen expands the recording with its overlay and playback controls; exiting restores the page and retained position. Added narrow `.gitignore` exceptions for Flutter `lib/data` source and the `scripts/spotlens` deployment templates, which were previously hidden by broad dataset/package ignore rules. Dataset, media, model and run directories remain ignored. No report-writing record or Word report was changed by this implementation task.
+
+### 1Panel update guide — step by step
+
+These steps target the **previously documented** server layout, not a new remote inspection. The known package folder is `/opt/1panel/www/sites/spotlens/index/spotlens`, the website Run Directory is `/spotlens/public`, OpenResty uses host networking, and the backend container is `spotlens-backend` on private port 8765. If you moved the installation, use its current package path. This update was built and tested locally; it has not been applied to your private server by this task.
+
+#### 1. Back up the current files and website configuration
+
+In **WebSites → spotlens.cc → Configuration**, save a copy of the current OpenResty configuration. In **Files**, go to `/opt/1panel/www/sites/spotlens/index/` and back up the existing `spotlens` folder before overwriting files. Also retain the current Compose configuration and environment values. Keep the running service's `spotlens-runs` named volume; it contains active history and SQLite storage. An uploaded `runs` folder is not the same as this mounted runtime volume.
+
+#### 2. Upload the update ZIP into the existing package folder
+
+Upload `spotlens-adminbeta-update.zip` into `/opt/1panel/www/sites/spotlens/index/spotlens`, then extract it **in that directory**, allowing the updated files to overwrite their old counterparts. The archive has relative paths directly at its root; do not create another nested `spotlens` directory. After extraction, check that these paths exist:
+
+```text
+/opt/1panel/www/sites/spotlens/index/spotlens/public/index.html
+/opt/1panel/www/sites/spotlens/index/spotlens/src/parking_probe/admin_review.py
+/opt/1panel/www/sites/spotlens/index/spotlens/data/adminbeta/manifest.json
+/opt/1panel/www/sites/spotlens/index/spotlens/data/adminbeta/overhead-1.mp4
+/opt/1panel/www/sites/spotlens/index/spotlens/deploy/nginx-adminbeta.conf
+```
+
+The ZIP contains the complete rebuilt frontend, updated API source/launcher, five review MP4s, editable Flutter source, package manifest and documentation. It intentionally does not replace `.env`, Compose, original source recordings, models, presets or `runs`. Do not delete those folders. The complete local `spotlens` folder is also updated if a full package is needed, but this smaller ZIP is sufficient for the existing installation.
+
+#### 3. Add the clean page routes
+
+Open **WebSites → spotlens.cc → Configuration → Configuration file** (label may be **Config**). Inside the existing `server { ... }` block, add the following rules, copied from `deploy/nginx-adminbeta.conf`:
+
+```nginx
+location = /adminbeta {
+    try_files /index.html =404;
+    add_header Cache-Control "no-cache";
+}
+location = /adminbeta/ {
+    return 301 /adminbeta$is_args$args;
+}
+location = /replay {
+    try_files /index.html =404;
+    add_header Cache-Control "no-cache";
+}
+location = /replay/ {
+    return 301 /replay$is_args$args;
+}
+```
+
+These rules serve Flutter's entry file while retaining the address the visitor typed. Keep the website's existing root, Run Directory, HTTPS certificate and enabled `/api/` reverse proxy. **Do not add another `/api/` proxy**: the existing preserving proxy to `http://127.0.0.1:8765` covers the new JSON and video endpoints. Its `proxy_pass` must retain `/api/...` unchanged, and proxy caching should remain disabled. If your configuration already has an exact `/adminbeta` or `/replay` rule, edit it rather than creating a duplicate. Save and let 1Panel validate/reload OpenResty.
+
+#### 4. Find the existing Compose file
+
+Go to **Containers → Composes → spotlens** and inspect its existing configuration. Keep its absolute build context pointing to `/opt/1panel/www/sites/spotlens/index/spotlens`, the current host-network settings and the existing `spotlens-runs:/app/runs` volume. Do not create a second competing backend. If you need to find the exact Compose file from **1Panel → Terminal**, run:
+
+```bash
+docker inspect spotlens-backend --format '{{ index .Config.Labels "com.docker.compose.project.config_files" }}'
+```
+
+This prints its actual saved filename. The earlier setup used the directory `/opt/1panel/docker/compose/spotlens`; the filename is commonly `docker-compose.yml`. Use the printed full filename in the next step if it differs from the example. There is no need to install Flutter or manually install Python packages on the server: the uploaded frontend is compiled and the existing Dockerfile installs the runtime.
+
+#### 5. Rebuild and recreate the backend
+
+In **1Panel → Terminal**, run the following, using the Compose filename found in step 4:
+
+```bash
+docker compose -f /opt/1panel/docker/compose/spotlens/docker-compose.yml up -d --build --force-recreate spotlens
+docker logs --tail 80 spotlens-backend
+```
+
+Wait for the build to finish and the container to report that Spotlens is ready. The source is copied into the Docker image, so uploading new Python files and clicking **Restart** alone would continue running the old image. Rebuilding/recreating uses the updated code while retaining the named volume. **Do not run `docker compose down -v` or remove the volume.** If your panel exposes a build/recreate operation, it must perform the same image rebuild; the terminal command avoids relying on translated button names. No extra public port is needed.
+
+#### 6. Check the API and page
+
+First open `https://spotlens.cc/api/adminbeta/recordings` in the browser. It should return JSON with five recordings, `media_ready: true` for each and `live_availability: false`. Then type `https://spotlens.cc/adminbeta` manually. Refresh it directly once to verify the clean URL rule. Select each recording, play/pause, seek forwards and backwards, and select a marked bay. The table, Final colours and count cards must agree. The page initially opens paused on CHAD Recording 1.
+
+Video seeking requires byte-range responses. From the panel terminal you can check:
+
+```bash
+curl -I https://spotlens.cc/api/adminbeta/recordings/chad-1/video
+curl -sS -D - -H 'Range: bytes=0-31' https://spotlens.cc/api/adminbeta/recordings/chad-1/video -o /dev/null
+```
+
+The first response should include `Content-Type: video/mp4` and `Accept-Ranges: bytes`. The second should be HTTP 206 with a `Content-Range` header. Also check the normal homepage and both `/replay` and the older `/#/replay` link. The homepage must not show an admin entry button.
+
+#### 7. If something does not load
+
+- **`/adminbeta` returns OpenResty 404:** check step 3 and ensure the website still serves `spotlens/public`.
+- **The page still shows the old application:** hard-refresh the browser, or clear site data for `spotlens.cc`, then reload. Confirm the new `public/main.dart.js` was extracted into the correct folder.
+- **`/api/adminbeta/recordings` returns 404 but the old API works:** the old backend image is still running. Complete the rebuild/recreate in step 5.
+- **API returns 502:** inspect `docker logs --tail 80 spotlens-backend` and confirm the existing proxy still targets the correct private listener.
+- **Video API returns 503 or `media_ready` is false:** check the five MP4s and manifest under `data/adminbeta` inside the build context, then rebuild the image. Do not move them into `public` or rename them.
+- **Video works but analysis is unavailable:** old/missing/invalid analysis is shown as unknown. Click **Run new analysis** explicitly if needed. If it fails, inspect `runs/areas/<run-id>/web-analysis-error.txt` inside the container's mounted run storage; connectivity does not prove analysis completion.
+- **Table is wider than the screen:** scroll it horizontally to inspect the remaining model columns and reasons. The recording stays above the data.
+
+#### 8. Roll back if needed
+
+Restore the backed-up package files and OpenResty configuration, then rebuild/recreate the same Compose service again. Retain the same named volume and environment settings throughout. Verify the homepage and old API routes after rollback. The update does not require a database migration and does not change model thresholds, bay maps or existing detector evidence.
+
+Official references checked for the workflow: [Flutter clean URL configuration](https://docs.flutter.dev/ui/navigation/url-strategies), [Flutter web video/range behaviour](https://pub.dev/packages/video_player_web), [1Panel Composes](https://1panel.pro/docs/v2/user_manual/containers/composes/), [1Panel website configuration](https://1panel.pro/docs/v2/user_manual/websites/website_config_basic/), and [Nginx try_files](https://nginx.org/en/docs/http/ngx_http_core_module.html#try_files). Menu wording can differ between 1Panel versions.
+
+### Verification record
+
+The new store/HTTP checks passed together with existing website/deployment tests. The wider targeted Python run passed **64 tests** across admin review, web/deployment, replay, interface, OpenCV-first selection and registration. The complete Flutter suite passed **43 tests**, including four responsive widths, linked polygon/table selection, rapid recording changes, source validation, no future-sample borrowing, gap expiry and absence of a homepage admin link. Flutter analysis passed and the production web build completed. These are software verification results, not a new measured occupancy accuracy.
+
+Browser and package verification receipts, screenshots and media checks are retained under `runs/verification/adminbeta-20261102/`. The final local verification outcome is recorded there with the upload archive's size/hash. Remote installation, current private-server health and performance under public load are not claimed by a local build.
+
+Connected Chrome verification passed for all five recordings and checked every displayed sample-zero Final table cell against its API row. It exercised mouse-based bay and row selection, keyboard playback controls, forward/backward seeks, full recording fullscreen and exit, speed selection, marking toggles, direct page reload, trailing-slash redirect and legacy replay bookmarks. No analysis POST was made and no JavaScript page error occurred. Video requests returned HTTP 206. Screenshots were inspected at 1440×1100, 768×1100 and a genuine 390×844 viewport, including reduced-motion contexts. Responsive captures wait for the embedded video compositor, avoiding an initial image of markings over an unpainted video layer. No page-wide horizontal scrolling was observed; table scrolling remains intentional.
+
+All five review outputs were independently checked for H.264 encoding, pinned output hashes, dimensions, unchanged source FPS and unchanged frame count. Stabilized Overhead frames at 0, 15 and 27 seconds were compared with the existing registration output; mean absolute pixel differences after H.264 encoding were approximately 2.48, 2.67 and 2.61 on the 0–255 scale. These are media-alignment/encoding checks, not occupancy accuracy. The complete updated package passed its 272-file integrity/runtime check, loaded all three existing detector models and retained consistent saved homepage counts. A separate fresh packaged-server check validated the five admin timelines and seekable videos without authentication or inference. Docker/OpenResty are not installed locally, so the Linux container rebuild and `nginx -t` are not claimed as tested; 1Panel must validate/reload the supplied rules during installation.
+
+## 5 November 2026 — Clearer parking area labels
+
+The Flutter website now presents **Parking Area A** for the nine-space angled camera view previously displayed as CHAD, and **Parking Area B** for the 69-space top-down view previously displayed as Overhead. The homepage card headings use bold navy text, with an angled/top-down camera description below. Recording selectors, homepage sample captions, replay source labels and the beta recording viewer use the same area aliases. The replay selector was widened so the longer labels remain readable. The two areas are demonstration sources recorded during different periods; the aliases do not establish a common physical campus or simultaneous live availability.
+
+`apps/parking_web/lib/data/area_labels.dart` centralises the presentation mapping. Original API identifiers (`chad`, `overhead`, `chad-1` through `chad-4`, and `overhead-1`), saved source names, bay IDs, capacities and research provenance remain unchanged. No Python detector logic, model, threshold, mapped polygon, analysis result or server configuration changed for this naming revision.
+
+Flutter analysis passed, all **43 existing tests** passed with the expected presentation labels updated, and a production web build completed. The build retains the earlier non-blocking warning about an unused Cupertino icon font; Material icons render normally. The local preview serves the refreshed compiled website, and the existing `spotlens` folder and `spotlens-adminbeta-update.zip` contain the updated application source, frontend and handbook. Environment files and persistent runs are preserved by the package updater. This local update has not been deployed to the private server.
+
+To publish this label change on the existing installation, back up and replace the website's `spotlens/public` files with the refreshed package copy, then hard-refresh the browser. The existing `/api/` proxy, runs volume and environment settings can stay in place. This naming-only frontend change does not require a new detector run or a backend image rebuild. The earlier adminbeta backend installation instructions above still apply if that feature has not yet been installed.
+
+Connected browser checks passed on the homepage, `/replay` and `/adminbeta` at 1440×1100 and 390×844. Both area names were checked on the homepage and in the replay/admin selector menus; the bold area headings and phone card layout were visually inspected. The homepage's **View parking areas** action still scrolls to the cards. There were no JavaScript page errors and no inference POST requests during these checks. The refreshed package contains 273 hash-verified files; the 94-file update ZIP passed its integrity check. The local preview was restarted at `http://localhost:8765/`.

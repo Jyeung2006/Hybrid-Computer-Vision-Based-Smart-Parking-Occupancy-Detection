@@ -1,0 +1,8 @@
+.venv
+.git
+.env
+__pycache__
+**/__pycache__
+apps
+verification-results.json
+package-manifest.json

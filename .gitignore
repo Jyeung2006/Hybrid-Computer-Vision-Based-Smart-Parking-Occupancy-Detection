@@ -9,3 +9,8 @@ data/
 runs/
 spotlens/
 *.log
+# These are source directories, not the ignored dataset/upload directories.
+!apps/parking_web/lib/data/
+!apps/parking_web/lib/data/*.dart
+!scripts/spotlens/
+/spotlens-adminbeta-update.zip
