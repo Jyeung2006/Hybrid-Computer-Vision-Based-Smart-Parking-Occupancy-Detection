@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:parking_web/data/parking_snapshot.dart';
 import 'package:parking_web/replay_page.dart';
 
 Map<String, dynamic> fixture() => {
@@ -50,9 +51,13 @@ void main() {
     expect(() => validateReplaySnapshot(live), throwsFormatException);
   });
 
-  testWidgets('shows historical area counts and provisional bay', (
-    tester,
-  ) async {
+  test('a vacant bay that is not available is shown as not sure', () {
+    final data = fixture();
+    data['bays'][0]['available'] = false;
+    expect(replaySpaces(data).first.state, SpaceState.unsure);
+  });
+
+  testWidgets('shows free and taken spaces from the recording', (tester) async {
     final client = MockClient(
       (_) async => http.Response(jsonEncode(fixture()), 200),
     );
@@ -65,15 +70,12 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(
-      find.text(
-        'Simulation, not live availability. Frame times are positions in historical footage; the original capture time is unknown.',
-      ),
-      findsOneWidget,
-    );
-    expect(find.text('Historically available'), findsOneWidget);
-    expect(find.text('OCCUPIED (P)'), findsOneWidget);
-    expect(find.text('B01'), findsOneWidget);
+    expect(find.textContaining('not a live camera'), findsOneWidget);
+    String count(String label) =>
+        tester.widget<Text>(find.byKey(Key('legend-$label'))).data!;
+    expect(count('Free'), '1');
+    expect(count('Taken'), '1');
+    expect(find.text('Stop'), findsOneWidget);
   });
 
   for (final width in [320.0, 390.0, 768.0, 1440.0]) {

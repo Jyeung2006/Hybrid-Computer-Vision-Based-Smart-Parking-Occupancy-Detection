@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -7,7 +8,7 @@ import 'package:http/testing.dart';
 import 'package:parking_web/admin/review_player.dart';
 import 'package:parking_web/adminbeta_page.dart';
 import 'package:parking_web/data/admin_review.dart';
-import 'package:parking_web/data/parking_snapshot.dart';
+import 'package:parking_web/data/parking_api.dart';
 import 'package:parking_web/main.dart';
 
 Map<String, dynamic> recording([String id = 'chad-1']) => {
@@ -355,9 +356,23 @@ void main() {
   );
 
   testWidgets('homepage has no admin entry link', (tester) async {
-    await tester.pumpWidget(const ParkingApp(snapshot: demoSnapshot));
+    await tester.pumpWidget(
+      ParkingApp(
+        api: ParkingApi(
+          base: Uri.parse('http://localhost:8765'),
+          client: MockClient(
+            (_) async => http.Response(
+              File('test/fixtures/recorded.json').readAsStringSync(),
+              200,
+            ),
+          ),
+        ),
+      ),
+    );
     await tester.pumpAndSettle();
+    expect(find.text('Find a free parking space'), findsOneWidget);
     expect(find.textContaining('adminbeta'), findsNothing);
     expect(find.text('ADMIN BETA'), findsNothing);
+    await tester.pumpWidget(const SizedBox());
   });
 }

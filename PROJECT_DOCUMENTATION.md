@@ -8449,3 +8449,14 @@ Flutter analysis passed, all **43 existing tests** passed with the expected pres
 To publish this label change on the existing installation, back up and replace the website's `spotlens/public` files with the refreshed package copy, then hard-refresh the browser. The existing `/api/` proxy, runs volume and environment settings can stay in place. This naming-only frontend change does not require a new detector run or a backend image rebuild. The earlier adminbeta backend installation instructions above still apply if that feature has not yet been installed.
 
 Connected browser checks passed on the homepage, `/replay` and `/adminbeta` at 1440×1100 and 390×844. Both area names were checked on the homepage and in the replay/admin selector menus; the bold area headings and phone card layout were visually inspected. The homepage's **View parking areas** action still scrolls to the cards. There were no JavaScript page errors and no inference POST requests during these checks. The refreshed package contains 273 hash-verified files; the 94-file update ZIP passed its integrity check. The local preview was restarted at `http://localhost:8765/`.
+
+## 24 December 2026: Visitor page redesign
+
+The website was redesigned for a driver who wants a free space. This replaces the home and replay page descriptions earlier in this document. The API, detector, thresholds, bay outlines and saved results did not change.
+
+- **Home page:** two area buttons with their free counts, and a map of the chosen area. The area with the most free spaces opens first. Area A always shows Recording 1.
+- **Removed from the home page:** the combined total and occupancy ring, recording selector, **Run new analysis**, replay link, analysis messages, provisional counts, sample positions and recording names. The combined total was removed because the two areas were filmed at different times. The review page at `/adminbeta` keeps the detection details and **Run new analysis**.
+- **Kept, in plain words:** the results come from saved recordings and not a live camera, the date each recording was analysed, and spaces that cannot be read.
+- **Meaning of each colour:** free is a confirmed vacant bay. Taken is an occupied bay, including provisional occupied. Not sure is an uncertain, unknown or provisional vacant bay, and is never counted as free.
+- **Map:** `apps/parking_web/lib/data/lot_layout.dart` holds the plan of both areas. Row and space numbers are display names only. A test compares the plan with the bay outlines in `presets/`. If the backend sends different bays, the page shows a plain grid.
+- **Replay page:** `/replay` uses the same map and still opens by its address.

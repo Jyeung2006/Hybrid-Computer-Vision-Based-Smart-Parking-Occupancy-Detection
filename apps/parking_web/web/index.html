@@ -18,21 +18,28 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Find your next parking space. Recorded CHAD and Overhead parking analysis.">
-  <meta name="theme-color" content="#315FEA">
+  <meta name="description" content="See which parking spaces are free. Results come from saved recordings, not a live camera.">
+  <meta name="theme-color" content="#FFFFFF">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Parking">
+  <meta name="apple-mobile-web-app-title" content="Spotlens">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
 
-  <title>Parking — Find your next space</title>
+  <title>Spotlens: find a free parking space</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #fff; }
+    #splash { position: fixed; inset: 0; display: grid; place-items: center; background: #fff; }
+    #splash img { width: 56px; height: 56px; }
+  </style>
 </head>
 <body>
+  <!-- Shown while the app downloads, removed when its first screen is drawn. -->
+  <div id="splash"><img src="favicon.svg" alt="Loading Spotlens"></div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
@@ -42,6 +49,7 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('splash')?.remove());
     // Preserve bookmarks from the original hash-routed Flutter release.
     if (location.pathname === '/' && ['#/replay', '#/adminbeta'].includes(location.hash)) {
       history.replaceState(null, '', location.hash.slice(1) + location.search);

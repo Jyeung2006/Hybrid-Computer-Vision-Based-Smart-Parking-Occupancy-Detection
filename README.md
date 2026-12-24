@@ -92,7 +92,7 @@ cd ../..
 
 Open **http://127.0.0.1:8765/**. Keep the terminal running. The script builds Flutter and starts the Python website/API host on the same address.
 
-**What you see:** the browser shows a circular occupancy chart and availability cards for **Parking Area A** (nine spaces, angled camera view) and **Parking Area B** (69 spaces, top-down camera view), using recorded Python Final results. These display names correspond to the original CHAD Camera 1 and Overhead sources; backend IDs and historical dataset names remain unchanged. A recording selector, **Run new analysis**, and **Open replay demo** are available. The replay page shows individual bays, source time, decision source, and confirmed/provisional/stale states.
+**What you see:** one page for drivers. Choose **Parking Area A** (nine spaces) or **Parking Area B** (69 spaces) to see how many spaces are free and where they are on a simple map. The map marks each space as free, taken or not sure, and only a confirmed vacant bay counts as free. The page says that the results come from saved recordings, not a live camera. Detection details, the recording selector and **Run new analysis** are not shown to visitors. They are on the review page at `/adminbeta`. The recording player is at `/replay`. Neither page is linked from the visitor page. These area names correspond to the original CHAD Camera 1 and Overhead sources. Backend IDs and dataset names remain unchanged.
 
 To reuse an existing web build:
 

@@ -31,7 +31,7 @@ Color reviewColor(String state, [bool provisional = false]) => provisional
     ? const Color(0xFF9C6814)
     : switch (state) {
         'occupied' => const Color(0xFFBA3D58),
-        'vacant' => ParkingColors.green,
+        'vacant' => ParkingColors.free,
         'uncertain' => const Color(0xFF996417),
         _ => ParkingColors.muted,
       };
@@ -326,7 +326,7 @@ class _AdminBetaPageState extends State<AdminBetaPage> {
                             Container(
                               padding: const EdgeInsets.all(10),
                               decoration: BoxDecoration(
-                                color: ParkingColors.blue,
+                                color: ParkingColors.ink,
                                 borderRadius: BorderRadius.circular(13),
                               ),
                               child: const Icon(
@@ -345,7 +345,7 @@ class _AdminBetaPageState extends State<AdminBetaPage> {
                             ),
                           ],
                         ),
-                        _badge('ADMIN BETA', ParkingColors.blue),
+                        _badge('ADMIN BETA', ParkingColors.ink),
                         const Text(
                           'Recorded results · No live availability',
                           style: TextStyle(
@@ -695,7 +695,7 @@ class _AdminBetaPageState extends State<AdminBetaPage> {
                                 _stat(
                                   'MAPPED BAYS',
                                   timeline!.bays.length,
-                                  ParkingColors.navy,
+                                  ParkingColors.ink,
                                 ),
                               ],
                             ),
@@ -745,7 +745,7 @@ class _AdminBetaPageState extends State<AdminBetaPage> {
                                 dataRowMinHeight: 58,
                                 dataRowMaxHeight: 90,
                                 headingRowColor: const WidgetStatePropertyAll(
-                                  ParkingColors.paleBlue,
+                                  ParkingColors.surface,
                                 ),
                                 columns: [
                                   for (final label in [
@@ -1141,7 +1141,7 @@ Widget _card({Key? key, required Widget child}) => Container(
     border: Border.all(color: ParkingColors.border),
     boxShadow: [
       BoxShadow(
-        color: ParkingColors.navy.withValues(alpha: .025),
+        color: ParkingColors.ink.withValues(alpha: .025),
         blurRadius: 25,
         offset: const Offset(0, 8),
       ),

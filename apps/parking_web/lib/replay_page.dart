@@ -1,11 +1,14 @@
-import 'data/area_labels.dart';
 import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
+import 'data/area_labels.dart';
+import 'data/parking_snapshot.dart';
 import 'theme.dart';
+import 'widgets/page_frame.dart';
+import 'widgets/parking_map.dart';
 
 Map<String, dynamic> validateReplaySnapshot(Map<String, dynamic> data) {
   if (data['mode'] != 'replay' ||
@@ -105,7 +108,7 @@ class _ReplayPageState extends State<ReplayPage> {
       if (mounted) {
         setState(() {
           _data = null;
-          _error = 'Replay backend unavailable. Historical counts are hidden.';
+          _error = 'We could not reach Spotlens. Trying again.';
         });
       }
     }
@@ -131,8 +134,8 @@ class _ReplayPageState extends State<ReplayPage> {
       if (response.statusCode != 202) {
         throw StateError(
           response.statusCode == 409
-              ? 'Another replay is still running. Stop it before starting a new one.'
-              : 'Could not change the replay.',
+              ? 'Another recording is still playing. Stop it first.'
+              : 'Something went wrong. Please try again.',
         );
       }
     } catch (error) {
@@ -156,312 +159,155 @@ class _ReplayPageState extends State<ReplayPage> {
     super.dispose();
   }
 
+  String get _statusText {
+    if (_error != null) return _error!;
+    final seconds = (_data?['replay_seconds'] as num?)?.round() ?? 0;
+    return switch (_data?['status']) {
+      null => 'Connecting…',
+      'preparing' => 'Getting the recording ready. This can take a minute.',
+      'playing' => 'Playing. $seconds seconds into the recording.',
+      'stopping' => 'Stopping…',
+      'stopped' => 'Stopped.',
+      'complete' => 'Finished.',
+      'complete_with_errors' => 'Finished. Some moments could not be read.',
+      'failed' => 'This recording could not be played.',
+      _ => 'Choose a recording and press Play.',
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
     final data = _data;
-    final bays =
-        (data?['bays'] as List?)?.cast<Map<String, dynamic>>() ??
-        const <Map<String, dynamic>>[];
-    final status = data?['status'] as String? ?? 'idle';
-    final running =
-        status == 'preparing' || status == 'playing' || status == 'stopping';
-    final capacity = data?['capacity'] as int? ?? 0;
-    final available = data?['available'] as int? ?? 0;
-    final occupied = (data?['counts'] as Map?)?['occupied'] as int? ?? 0;
-    final stale = (data?['counts'] as Map?)?['stale'] as int? ?? 0;
-    final provisional = data?['provisional_occupied'] as int? ?? 0;
-    return Scaffold(
-      backgroundColor: ParkingColors.background,
-      appBar: AppBar(
-        title: const Text('Replay demo'),
-        backgroundColor: ParkingColors.background,
-      ),
-      body: SafeArea(
-        child: SingleChildScrollView(
-          child: Center(
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 1160),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 20,
-                  vertical: 28,
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Watch one recording unfold.',
-                      style: Theme.of(context).textTheme.headlineMedium
-                          ?.copyWith(
-                            color: ParkingColors.navy,
-                            fontWeight: FontWeight.w800,
-                          ),
-                    ),
-                    const SizedBox(height: 8),
-                    const Text(
-                      'Simulation, not live availability. Frame times are positions in historical footage; the original capture time is unknown.',
-                      style: TextStyle(color: ParkingColors.muted),
-                    ),
-                    const SizedBox(height: 20),
-                    Card(
-                      child: Padding(
-                        padding: const EdgeInsets.all(20),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Wrap(
-                              spacing: 12,
-                              runSpacing: 12,
-                              crossAxisAlignment: WrapCrossAlignment.center,
-                              children: [
-                                SizedBox(
-                                  width: 300,
-                                  child: DropdownButtonFormField<String>(
-                                    initialValue: _selected,
-                                    isExpanded: true,
-                                    decoration: const InputDecoration(
-                                      labelText: 'Historical recording',
-                                      border: OutlineInputBorder(),
-                                    ),
-                                    items: [
-                                      for (final id in const [
-                                        'chad-1',
-                                        'chad-2',
-                                        'chad-3',
-                                        'chad-4',
-                                        'overhead-1',
-                                      ])
-                                        DropdownMenuItem(
-                                          value: id,
-                                          child: Text(recordingLabel(id)),
-                                        ),
-                                    ],
-                                    onChanged: running
-                                        ? null
-                                        : (value) {
-                                            if (value != null) {
-                                              setState(() => _selected = value);
-                                            }
-                                          },
-                                  ),
-                                ),
-                                FilledButton.icon(
-                                  onPressed: running || _busy
-                                      ? null
-                                      : () => _post('/api/replay/start', {
-                                          'source_id': _selected,
-                                        }),
-                                  icon: const Icon(Icons.play_arrow_rounded),
-                                  label: const Text('Start paced replay'),
-                                  style: FilledButton.styleFrom(
-                                    minimumSize: const Size(48, 50),
-                                  ),
-                                ),
-                                OutlinedButton.icon(
-                                  onPressed: running && !_busy
-                                      ? () => _post('/api/replay/stop')
-                                      : null,
-                                  icon: const Icon(Icons.stop_rounded),
-                                  label: const Text('Stop'),
-                                  style: OutlinedButton.styleFrom(
-                                    minimumSize: const Size(48, 50),
-                                  ),
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 12),
-                            Text(
-                              _error ??
-                                  data?['message'] as String? ??
-                                  'Connecting…',
-                              style: TextStyle(
-                                color: _error == null
-                                    ? ParkingColors.muted
-                                    : Colors.red.shade700,
-                              ),
-                            ),
-                            if (data?['source_id'] != null) ...[
-                              const SizedBox(height: 6),
-                              Text(
-                                '${recordingLabel(data!['source_id'] as String)} · video position ${((data['replay_seconds'] as num?)?.toStringAsFixed(0) ?? '—')} s'
-                                ' · processed ${data['last_processed_at'] ?? '—'}',
-                                style: const TextStyle(
-                                  color: ParkingColors.muted,
-                                  fontSize: 12,
-                                ),
-                              ),
-                            ],
-                          ],
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 22),
-                    Wrap(
-                      spacing: 12,
-                      runSpacing: 12,
-                      children: [
-                        _Metric(label: 'Mapped bays', value: '$capacity'),
-                        _Metric(
-                          label: 'Historically available',
-                          value: '$available',
-                        ),
-                        _Metric(
-                          label: 'Occupied estimates',
-                          value: '$occupied',
-                        ),
-                        _Metric(
-                          label: 'Provisional occupied',
-                          value: '$provisional',
-                        ),
-                        _Metric(label: 'Stale / unavailable', value: '$stale'),
-                      ],
-                    ),
-                    const SizedBox(height: 24),
-                    Text(
-                      'Individual bays',
-                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        color: ParkingColors.navy,
-                        fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    const Text(
-                      'A possible occupied result blocks availability immediately. A state change confirms after three valid observations.',
-                      style: TextStyle(color: ParkingColors.muted),
-                    ),
-                    const SizedBox(height: 12),
-                    if (bays.isEmpty)
-                      const Text('Start a replay to see bay observations.'),
-                    LayoutBuilder(
-                      builder: (context, constraints) {
-                        final width = constraints.maxWidth;
-                        final columns = width >= 900
-                            ? 4
-                            : width >= 600
-                            ? 3
-                            : width >= 390
-                            ? 2
-                            : 1;
-                        return GridView.builder(
-                          shrinkWrap: true,
-                          physics: const NeverScrollableScrollPhysics(),
-                          itemCount: bays.length,
-                          gridDelegate:
-                              SliverGridDelegateWithFixedCrossAxisCount(
-                                crossAxisCount: columns,
-                                crossAxisSpacing: 12,
-                                mainAxisSpacing: 12,
-                                mainAxisExtent: 128,
-                              ),
-                          itemBuilder: (context, index) =>
-                              _BayCard(bay: bays[index]),
-                        );
-                      },
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _Metric extends StatelessWidget {
-  const _Metric({required this.label, required this.value});
-  final String label, value;
-  @override
-  Widget build(BuildContext context) => Container(
-    constraints: const BoxConstraints(minWidth: 145),
-    padding: const EdgeInsets.all(16),
-    decoration: BoxDecoration(
-      color: Colors.white,
-      borderRadius: BorderRadius.circular(16),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          value,
-          style: const TextStyle(
-            fontSize: 26,
-            fontWeight: FontWeight.w800,
-            color: ParkingColors.navy,
-          ),
-        ),
-        Text(
-          label,
-          style: const TextStyle(fontSize: 12, color: ParkingColors.muted),
-        ),
-      ],
-    ),
-  );
-}
-
-class _BayCard extends StatelessWidget {
-  const _BayCard({required this.bay});
-  final Map<String, dynamic> bay;
-  @override
-  Widget build(BuildContext context) {
-    final state = bay['state'] as String? ?? 'unknown';
-    final provisional = bay['provisional'] == true;
-    final label = state == 'occupied' && provisional
-        ? 'OCCUPIED (P)'
-        : state.toUpperCase();
-    final confirmed = bay['confirmed_state'] as String?;
-    final detail = state == 'stale'
-        ? 'Last confirmed ${confirmed ?? 'none'}'
-        : confirmed == state
-        ? 'Confirmed · ${bay['source'] ?? 'no source'}'
-        : 'Candidate ${bay['candidate_streak'] ?? 0}/3 · ${bay['source'] ?? 'no source'}';
-    final color = state == 'vacant'
-        ? const Color(0xFF087E66)
-        : state == 'occupied'
-        ? const Color(0xFFAB4F3B)
-        : ParkingColors.muted;
-    return Semantics(
-      label:
-          '${bay['bay_id']}, $label, source ${bay['source'] ?? 'unresolved'}, '
-          'candidate ${bay['candidate_state'] ?? 'none'}, confirmed ${bay['confirmed_state'] ?? 'none'}',
-      child: Container(
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: color.withValues(alpha: .25)),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(
-              bay['bay_id'] as String? ?? 'Bay',
-              style: const TextStyle(
-                fontWeight: FontWeight.w800,
-                color: ParkingColors.navy,
-              ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              label,
+    final running = const {
+      'preparing',
+      'playing',
+      'stopping',
+    }.contains(data?['status']);
+    final sourceId = data?['source_id'] as String?;
+    final spaces = data == null ? <ParkingSpace>[] : replaySpaces(data);
+    return PageFrame(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Semantics(
+            header: true,
+            child: const Text(
+              'Watch a recording',
               style: TextStyle(
-                color: color,
+                fontSize: 31,
+                height: 1.1,
                 fontWeight: FontWeight.w800,
-                fontSize: 12,
+                letterSpacing: -1,
               ),
             ),
-            const SizedBox(height: 4),
+          ),
+          const SizedBox(height: 12),
+          const Text(
+            'See spaces change as a saved recording plays. This is not a live camera.',
+            key: Key('not-live'),
+            style: TextStyle(color: ParkingColors.muted),
+          ),
+          const SizedBox(height: 24),
+          Wrap(
+            spacing: 12,
+            runSpacing: 12,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 320),
+                child: DropdownButtonFormField<String>(
+                  key: ValueKey(_selected),
+                  initialValue: _selected,
+                  isExpanded: true,
+                  decoration: InputDecoration(
+                    labelText: 'Recording',
+                    border: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                  ),
+                  items: [
+                    for (final id in const [
+                      'chad-1',
+                      'chad-2',
+                      'chad-3',
+                      'chad-4',
+                      'overhead-1',
+                    ])
+                      DropdownMenuItem(
+                        value: id,
+                        child: Text(
+                          recordingLabel(id),
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                  ],
+                  onChanged: running
+                      ? null
+                      : (value) {
+                          if (value != null) setState(() => _selected = value);
+                        },
+                ),
+              ),
+              if (running)
+                OutlinedButton.icon(
+                  onPressed: _busy ? null : () => _post('/api/replay/stop'),
+                  icon: const Icon(Icons.stop_rounded),
+                  label: const Text('Stop'),
+                )
+              else
+                FilledButton.icon(
+                  onPressed: _busy || data == null
+                      ? null
+                      : () => _post('/api/replay/start', {
+                          'source_id': _selected,
+                        }),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: const Text('Play'),
+                ),
+            ],
+          ),
+          const SizedBox(height: 14),
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              _statusText,
+              style: TextStyle(
+                color: _error == null
+                    ? ParkingColors.muted
+                    : Theme.of(context).colorScheme.error,
+              ),
+            ),
+          ),
+          if (sourceId != null && spaces.isNotEmpty) ...[
+            const SizedBox(height: 28),
             Text(
-              detail,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(fontSize: 11, color: ParkingColors.muted),
+              recordingLabel(sourceId),
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+            ),
+            const SizedBox(height: 8),
+            MapLegend(spaces: spaces),
+            const SizedBox(height: 16),
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 760),
+              child: ParkingMap(name: recordingLabel(sourceId), spaces: spaces),
             ),
           ],
-        ),
+        ],
       ),
     );
   }
 }
+
+/// A space is free only while the backend says so. A vacant result that is
+/// old or not yet confirmed is shown as "Not sure".
+List<ParkingSpace> replaySpaces(Map<String, dynamic> data) => [
+  for (final bay in (data['bays'] as List).cast<Map<String, dynamic>>())
+    ParkingSpace(
+      bay['bay_id'] as String,
+      bay['available'] == true
+          ? SpaceState.free
+          : bay['state'] == 'occupied'
+          ? SpaceState.taken
+          : SpaceState.unsure,
+    ),
+];

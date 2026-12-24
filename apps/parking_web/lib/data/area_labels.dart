@@ -6,12 +6,6 @@ String parkingAreaLabel(String id, [String fallback = 'Parking area']) =>
     ? 'Parking Area B'
     : fallback;
 
-String parkingAreaView(String id) => id == 'chad'
-    ? 'Angled camera view'
-    : id == 'overhead'
-    ? 'Top-down camera view'
-    : 'Mapped parking area';
-
 String recordingLabel(String id, [String fallback = 'Recording']) {
   if (RegExp(r'^chad-[1-4]$').hasMatch(id)) {
     return 'Parking Area A · Recording ${id.substring(5)}';

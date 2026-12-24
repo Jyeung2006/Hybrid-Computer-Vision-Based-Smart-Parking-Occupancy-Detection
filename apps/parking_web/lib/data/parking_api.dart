@@ -4,6 +4,9 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'parking_snapshot.dart';
 
+/// The recording shown to visitors for Parking Area A.
+const visitorRecording = 'chad-1';
+
 class ParkingApi {
   ParkingApi({http.Client? client, Uri? base})
     : client = client ?? http.Client(),
@@ -11,7 +14,7 @@ class ParkingApi {
   final http.Client client;
   final Uri base;
 
-  Future<ParkingSnapshot> fetch(String recording) async {
+  Future<ParkingSnapshot> fetch([String recording = visitorRecording]) async {
     final uri = base
         .resolve('/api/occupancy')
         .replace(queryParameters: {'chad': recording});
@@ -26,18 +29,6 @@ class ParkingApi {
     return snapshot;
   }
 
-  Future<void> analyze() async {
-    final response = await client
-        .post(
-          base.resolve('/api/analysis'),
-          headers: {'X-Parking-Client': 'web'},
-        )
-        .timeout(const Duration(seconds: 8));
-    if (response.statusCode != 202 && response.statusCode != 409) {
-      throw StateError('Analysis could not start');
-    }
-  }
-
   void close() => client.close();
 }
 
@@ -45,65 +36,28 @@ class ParkingController extends ChangeNotifier {
   ParkingController(this.api);
   final ParkingApi api;
   ParkingSnapshot? snapshot;
-  String selectedRecording = 'chad-1';
-  String? error, actionError;
-  bool loading = false, submitting = false, _disposed = false;
-  int _generation = 0;
+  bool failed = false, loading = false, _disposed = false;
   Timer? _timer;
 
   void start() {
     refresh();
-    _timer = Timer.periodic(const Duration(seconds: 3), (_) {
-      if (!loading) refresh();
-    });
+    _timer = Timer.periodic(const Duration(seconds: 3), (_) => refresh());
   }
 
-  Future<void> selectRecording(String recording) async {
-    selectedRecording = recording;
-    snapshot =
-        null; // Do not show another recording's counts under a new selection.
-    await refresh();
-  }
-
+  /// Counts are cleared on failure, so old numbers are never left on screen.
   Future<void> refresh() async {
-    if (_disposed) return;
-    final generation = ++_generation;
+    if (_disposed || loading) return;
     loading = true;
     notifyListeners();
     try {
-      final next = await api.fetch(selectedRecording);
-      if (_disposed || generation != _generation) return;
-      snapshot = next;
-      error = null;
+      snapshot = await api.fetch();
+      failed = false;
     } catch (_) {
-      if (_disposed || generation != _generation) return;
       snapshot = null;
-      error =
-          'Backend unavailable. Counts are hidden until the connection returns.';
+      failed = true;
     } finally {
-      if (!_disposed && generation == _generation) {
-        loading = false;
-        notifyListeners();
-      }
-    }
-  }
-
-  Future<void> analyze() async {
-    if (submitting || snapshot?.analysisStatus == 'running') return;
-    submitting = true;
-    actionError = null;
-    notifyListeners();
-    try {
-      await api.analyze();
-      if (!_disposed) await refresh();
-    } catch (_) {
-      actionError =
-          'Could not start the analysis. Check the backend and retry.';
-    } finally {
-      if (!_disposed) {
-        submitting = false;
-        notifyListeners();
-      }
+      loading = false;
+      if (!_disposed) notifyListeners();
     }
   }
 
